@@ -82,6 +82,7 @@ These are the limits that later measurements did not close. Settled corrections 
 - On 9 Nov 2026 the whitepaper body was there. The hour is proven selected-parent time, and the new time is counted once. `(3/4)^8` is still over one tenth. Their add and repay do not need a price. A stale branch opens when the past median passes the price time plus 30 minutes. On this devnet that median lagged the header, so the branch would not open on the wall clock. The covenants are still unpublished. [The whitepaper, read on 9 Nov 2026.](STUDY.md#the-whitepaper-read-on-9-nov-2026)
 - Ten percent of the reward recorded on 3 Nov 2026 is 20601722 sompi a block. Twenty percent is 41203444. One day of either slice, held at 200 percent, covers less than 50000 dollars at the paper's example price of 36600. The slice is the same KAS the vault already locks. It is not this study's backing. [A slice beside the vault.](STUDY.md#a-slice-beside-the-vault-asked-on-9-nov-2026)
 - On 10 Nov 2026 the posted proxy has the pool build the job. The header binds the payload the ASIC hashed. An alert after the block is public leaves that vote in the window. At the longest legal script the extra data still holds two 13-byte votes. The first vote and the last vote are different prices. The paper does not name the slice. [The proxy beside the ASIC.](STUDY.md#the-proxy-beside-the-asic-read-on-10-nov-2026)
+- On 9 Dec 2026 the whitepaper is version 1.1, one price, 25 percent an hour in both directions. One 10-minute window moves it by 3.79 percent up or 4.68 percent down. A full hour of the page's crash, from 100 toward 40, is 75. The first minute of that fall is 99.52. A stock kaspad 2.1.0 template writes `2.1.0/` in front of the miner's extra. The TN10 blocks this desk submitted that afternoon have no such prefix. The extra data is the 13-byte vote and nothing else. On a walk of 1500 selected parents, 11 of those votes did not move the lower median. `cappedQuote` is still the 9 Nov pair. The command passed 73 tests. [The whole extra.](STUDY.md#the-whole-extra-read-on-9-dec-2026)
 
 ## Shapes
 
@@ -113,6 +114,7 @@ Some earlier sentences were wrong, or too final. The ones that still change how 
 - A small cut of the miner reward was measured on 6 Nov 2026. One hundred basis points of 4400000000 sompi is 44000000. The finder keeps the rest. The hashrate share is unchanged when every block is cut the same way. The band around the median does not charge the coalition that sets the median. The earlier sentences that keep the full KAS reward stay in their sections. The subsidy table was not edited. [The brake and the haircut.](STUDY.md#the-brake-and-the-haircut-6-nov-2026)
 - On 7 Nov 2026 the whitepaper body was still absent, and the hour was still blank. On 9 Nov 2026 the body was there. It chooses proven selected-parent time, counted once. The 7 Nov sentence stays in its row. [The whitepaper, read on 9 Nov 2026.](STUDY.md#the-whitepaper-read-on-9-nov-2026)
 - On 9 Nov 2026 the note said a pool can write the payload, and that Sutton's post does not name a mechanism. On 10 Nov 2026 a reply names a proxy beside the ASIC. The pool still builds the job. The 9 Nov sentence stays in its section. [The proxy beside the ASIC.](STUDY.md#the-proxy-beside-the-asic-read-on-10-nov-2026)
+- On 10 Nov 2026 the paper still did not name the slice, and a base in front of the tag was the posted formula. On 9 Dec 2026 the TN10 blocks this desk read have the 13-byte vote as the whole extra, and a stock template from kaspad 2.1.0 writes `2.1.0/` in front of the miner's bytes. The 10 Nov sentence stays in its section. The 9 Nov model is still two prices. The page read on 9 Dec is one price. A full hour of the crash drawn there is 75. The 7 Nov quote of `f ≤ 1 − 12.5 = 60%` stays in its section. On this fetch the identity is the fraction 1 over 2.5. [The whole extra.](STUDY.md#the-whole-extra-read-on-9-dec-2026)
 
 The settled lines, including the block-count field, the balance reader, and the five percent run, are in [Pushback, kept on 3 Nov 2026](STUDY.md#pushback-kept-on-3-nov-2026).
 
@@ -121,7 +123,7 @@ The settled lines, including the block-count field, the balance reader, and the 
 | File | What it is |
 | --- | --- |
 | [FINDINGS.md](FINDINGS.md) | The short extract, then the handoff. The earlier long notes were not rewritten |
-| [STUDY.md](STUDY.md) | The argument, from 1 Nov through the reward slice on 9 Nov, and the proxy beside the ASIC on 10 Nov |
+| [STUDY.md](STUDY.md) | The argument, from 1 Nov through the reward slice on 9 Nov, the proxy beside the ASIC on 10 Nov, and the whole extra on 9 Dec |
 | [RESULTS.md](RESULTS.md) | What was submitted, and the transaction ids |
 | [ISSUES.md](ISSUES.md) | Each question, and whether the code answers it |
 | [DOORS.md](DOORS.md) | Who orders, and who holds the key |
