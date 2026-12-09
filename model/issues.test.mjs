@@ -619,3 +619,29 @@ test("the recorded public reward is one row of the same table", () => {
   assert.equal(perBlockSompi(2_060_172_230, 10), 206_017_223);
   assert.equal(206_017_223, 2 * 100_000_000 + 6_017_223);
 });
+
+test("the 9 Dec extras are a vote only when the whole extra is the 13 bytes", () => {
+  const vote = voteBytes(26_049);
+  assert.equal(selectedVote(vote, "exact"), 26_049);
+  const stock = [0x32, 0x2e, 0x31, 0x2e, 0x30, 0x2f].concat(vote);
+  assert.equal(Buffer.from(stock.slice(0, 6)).toString("ascii"), "2.1.0/");
+  assert.equal(selectedVote(stock, "exact"), null);
+  assert.equal(selectedVote(stock, "first"), 26_049);
+  assert.equal(selectedVote(stock, "last"), 26_049);
+  const name = [0x53, 0x54, 0x50, 0x20, 0x44, 0x65, 0x73, 0x6b];
+  assert.equal(Buffer.from(name).toString("ascii"), "STP Desk");
+  assert.equal(selectedVote(name, "exact"), null);
+  assert.equal(selectedVote(name, "first"), null);
+  assert.equal(selectedVote(name, "last"), null);
+  const prefixed = name.concat([0x2f], vote);
+  assert.equal(prefixed.length, 22);
+  assert.equal(selectedVote(prefixed, "exact"), null);
+  assert.equal(selectedVote(prefixed, "first"), 26_049);
+  assert.equal(selectedVote(prefixed, "last"), 26_049);
+});
+
+test("the 9 Dec blue-work window is under half", () => {
+  assert.equal(windowHasPrice(2_909, 6_000), false);
+  assert.equal(windowHasPrice(3_000, 6_000), true);
+  assert.equal(windowHasPrice(3_162, 6_000), true);
+});

@@ -73,3 +73,9 @@ test("the 9 Dec selected-parent counts stay with the larger side", () => {
   assert.equal(splitMedian(289, 11, 26200, 26270), 26200);
   assert.equal(splitMedian(11, 649, 26270, 26300), 26300);
 });
+
+test("sixteen lower votes do not move 2893 higher votes", () => {
+  // 16 desk votes under 2893 votes at 26100. 253 pool-name blocks added as lower votes still miss the index.
+  assert.equal(splitMedian(16, 2893, 26079, 26100), 26100);
+  assert.equal(splitMedian(269, 2893, 26079, 26100), 26100);
+});
