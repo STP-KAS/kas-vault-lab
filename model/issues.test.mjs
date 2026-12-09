@@ -645,3 +645,9 @@ test("the 9 Dec blue-work window is under half", () => {
   assert.equal(windowHasPrice(3_000, 6_000), true);
   assert.equal(windowHasPrice(3_162, 6_000), true);
 });
+
+test("the later 9 Dec blue-work window is still under half", () => {
+  assert.equal(windowHasPrice(2_904, 6_000), false);
+  assert.equal(windowHasPrice(3_000, 6_000), true);
+  assert.equal(windowHasPrice(3_144, 6_000), true);
+});

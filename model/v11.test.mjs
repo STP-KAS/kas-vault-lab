@@ -6,6 +6,7 @@ import {
   hoursUntil,
   provenHours,
   runMinutes,
+  lowerMedian,
   splitMedian,
   stepQuote,
   windowMovePct,
@@ -78,4 +79,18 @@ test("sixteen lower votes do not move 2893 higher votes", () => {
   // 16 desk votes under 2893 votes at 26100. 253 pool-name blocks added as lower votes still miss the index.
   assert.equal(splitMedian(16, 2893, 26079, 26100), 26100);
   assert.equal(splitMedian(269, 2893, 26079, 26100), 26100);
+});
+
+test("the later 9 Dec votes keep 26000", () => {
+  const votes = [];
+  for (let i = 0; i < 266; i += 1) votes.push(25_900);
+  for (let i = 0; i < 21; i += 1) votes.push(25_974);
+  for (let i = 0; i < 76; i += 1) votes.push(25_996);
+  for (let i = 0; i < 2422; i += 1) votes.push(26_000);
+  for (let i = 0; i < 119; i += 1) votes.push(26_112);
+  assert.equal(votes.length, 2_904);
+  assert.equal(lowerMedian(votes), 26_000);
+  const withNames = votes.concat(new Array(240).fill(25_974));
+  assert.equal(withNames.length, 3_144);
+  assert.equal(lowerMedian(withNames), 26_000);
 });
