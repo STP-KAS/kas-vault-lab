@@ -52,6 +52,8 @@ Each line is the short record. The link is the note for that day: what was done,
 | 9 Nov 2026 | The whitepaper, read here, no new chain | [The paper chooses proven time, counted once. Add and repay do not need a price. The fee sits beside the block reward.](STUDY.md#the-whitepaper-read-on-9-nov-2026) |
 | 9 Nov 2026 | These notes, no new chain | [Ten percent and twenty percent of the recorded reward are more KAS. Neither slice is chosen.](STUDY.md#a-slice-beside-the-vault-asked-on-9-nov-2026) |
 | 10 Nov 2026 | The local v2.1.0 tree, no new chain | [The header binds the payload the ASIC hashed. Two votes fit in one extra data, and the paper does not say which one counts.](STUDY.md#the-proxy-beside-the-asic-read-on-10-nov-2026) |
+| 9 Dec 2026 | Public TN10, localhost node | [The extra data is the 13-byte vote. A stock template writes `2.1.0/` in front. On 1500 selected parents, 11 votes did not move the lower median.](STUDY.md#the-whole-extra-read-on-9-dec-2026) |
+| 9 Dec 2026 | The same public TN10, mergeset blues, read only | [The 6000 blocks of highest blue work held 2909 votes. That is under half, so the window has no price. The text `STP Desk` is not a vote.](STUDY.md#the-blue-work-window-read-on-9-dec-2026) |
 
 The private devnet has no peers, no DNS seeds, and no UPnP. It is not public TN10 and it is not mainnet. Home ASICs were not pointed at it.
 
