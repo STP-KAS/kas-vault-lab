@@ -55,6 +55,7 @@ Each line is the short record. The link is the note for that day: what was done,
 | 9 Dec 2026 | Public TN10, localhost node | [The extra data is the 13-byte vote. A stock template writes `2.1.0/` in front. On 1500 selected parents, 11 votes did not move the lower median.](STUDY.md#the-whole-extra-read-on-9-dec-2026) |
 | 9 Dec 2026 | The same public TN10, mergeset blues, read only | [The 6000 blocks of highest blue work held 2909 votes. That is under half, so the window has no price. The text `STP Desk` is not a vote.](STUDY.md#the-blue-work-window-read-on-9-dec-2026) |
 | 9 Dec 2026 | The same public TN10, the same window, read again | [2904 of 6000 still vote, so the window has no price. The lower median moved from 26100 to 26000. 119 votes at 26112 did not hold the old integer.](STUDY.md#the-median-moved-read-on-9-dec-2026) |
+| 10 Dec 2026 | The same public TN10, localhost node, started again | [The fee was 100 sompi per gram in every bucket. A 13-byte vote at 25484 was accepted in a block that already held 8 transactions. No mempool flood was sent.](STUDY.md#back-on-the-node-read-on-10-dec-2026) |
 
 The private devnet has no peers, no DNS seeds, and no UPnP. It is not public TN10 and it is not mainnet. Home ASICs were not pointed at it.
 
@@ -122,6 +123,7 @@ Some earlier sentences were wrong, or too final. The ones that still change how 
 - On 10 Nov 2026 the paper still did not name the slice, and a base in front of the tag was the posted formula. On 9 Dec 2026 the TN10 blocks this desk read have the 13-byte vote as the whole extra, and a stock template from kaspad 2.1.0 writes `2.1.0/` in front of the miner's bytes. The 10 Nov sentence stays in its section. The 9 Nov model is still two prices. The page read on 9 Dec is one price. A full hour of the crash drawn there is 75. The 7 Nov quote of `f ≤ 1 − 12.5 = 60%` stays in its section. On this fetch the identity is the fraction 1 over 2.5. [The whole extra.](STUDY.md#the-whole-extra-read-on-9-dec-2026)
 - The 1500 selected parents are a different set from the 6000 blocks of highest blue work. On the later window, 2909 of 6000 vote, which is under the half, so that window has no stored price. The text `STP Desk` is not a vote. The same bytes, counted as votes, would open the window and would still store 26100. [The blue-work window.](STUDY.md#the-blue-work-window-read-on-9-dec-2026)
 - A second count of that window, the same day, is 2904 of 6000. The lower median moved from 26100 to 26000 with the larger count. 119 votes at 26112 did not hold the old integer. 266 votes at 25900 did not pull it down. Zero bytes in the price did not, on the 25900 block, clear the API's miner-info text. The byte `0x90` in the 26000 price did. [The median moved.](STUDY.md#the-median-moved-read-on-9-dec-2026)
+- On 10 Dec 2026 the same node was started again and was synced. Every fee bucket was 100 sompi per gram. A vote at 25484 was accepted in an 8-transaction block, with 0 rejects. The coinbase is not selected by that fee. A mempool flood was not sent. [Back on the node.](STUDY.md#back-on-the-node-read-on-10-dec-2026)
 
 The settled lines, including the block-count field, the balance reader, and the five percent run, are in [Pushback, kept on 3 Nov 2026](STUDY.md#pushback-kept-on-3-nov-2026).
 
@@ -130,7 +132,7 @@ The settled lines, including the block-count field, the balance reader, and the 
 | File | What it is |
 | --- | --- |
 | [FINDINGS.md](FINDINGS.md) | The short extract, then the handoff. The earlier long notes were not rewritten |
-| [STUDY.md](STUDY.md) | The argument, from 1 Nov through the reward slice on 9 Nov, the proxy beside the ASIC on 10 Nov, the whole extra on 9 Dec, the blue-work window later that day, and the median moving the same day |
+| [STUDY.md](STUDY.md) | The argument, from 1 Nov through the reward slice on 9 Nov, the proxy beside the ASIC on 10 Nov, the whole extra on 9 Dec, the blue-work window and the moved median that day, and the node started again on 10 Dec |
 | [RESULTS.md](RESULTS.md) | What was submitted, and the transaction ids |
 | [ISSUES.md](ISSUES.md) | Each question, and whether the code answers it |
 | [DOORS.md](DOORS.md) | Who orders, and who holds the key |
