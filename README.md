@@ -65,6 +65,7 @@ Each line is the short record. The link is the note for that day: what was done,
 | 10 Dec 2026 | The same public TN10, sixteen clients | [Sixteen clients were acknowledged at 1939 submits a second for 3609 seconds. That is 3 percent above the twelve-client hour, not 30 percent. The mempool peak was lower. Every marked move and swap was included. A chain block at the end still carries the 13-byte vote.](STUDY.md#the-sixteen-clients-read-on-10-dec-2026) |
 | 10 Dec 2026 | The same public TN10, the 6000 highest blue work | [2946 of 6000 vote, so the window has no price. The lower median is 24800. A blue-score sort of the same blocks counts 2950 and keeps 24800. The text `STP Desk` is 235 blocks.](STUDY.md#the-page-and-the-window-read-on-10-dec-2026) |
 | 10 Dec 2026 | The same public TN10, both miners voting | [3252 of 6000 vote, so the window has a price. The lower median is 24700. The Build script's 381 votes open it. A blue-score sort counts 3251 and keeps 24700. No extra is the text `STP Desk`.](STUDY.md#both-miners-vote-read-on-10-dec-2026) |
+| 10 Dec 2026 | The same public TN10, a quiet mempool | [Three payments, each sized to 250 percent of one dollar at 24686, were included. A swap of mass 5286 was included. The miners' file was 24638. The mempool size was 0.](STUDY.md#the-price-sized-move-read-on-10-dec-2026) |
 
 The private devnet has no peers, no DNS seeds, and no UPnP. It is not public TN10 and it is not mainnet. Home ASICs were not pointed at it.
 
