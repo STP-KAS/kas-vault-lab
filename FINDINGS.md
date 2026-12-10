@@ -165,3 +165,7 @@ This is a study. We are not claiming a stablecoin. From sink `8f1351687ce4f07a2c
 ## Back on the node, read on 10 Dec 2026
 
 This is a study. We are not claiming a stablecoin. The same localhost kaspad 2.1.0 was started again from the same appdir and reported itself synced. The fee estimate was 100 sompi per gram in every bucket. Eight templates held 2, 9, 2, 1, 1, 1, 9, and 1 transactions. No mempool flood was sent. The vote at 25484 was accepted inside an 8-transaction block, `c6248a310336db73272a234502a3bb5a6af2f5b8e842b871d77468cc437840fc`, with 0 rejects in the first 30 seconds. `f73f6988206588aee151ea694eb45b45b1e44cd8b9365620004ce8fc99d68f90` is the text `STP Desk`. The 78 stays in the section above. The long note is [Back on the node](STUDY.md#back-on-the-node-read-on-10-dec-2026).
+
+## The STWO opcodes, read on 10 Dec 2026
+
+This is a study. We are not claiming a stablecoin. Pull request [1195](https://github.com/kaspanet/rusty-kaspa/pull/1195) was open, one commit, `72935bfc30252ab0d8cb557863a5f99cdcad65e0`. It adds `OpBlake2s` at `0xdb`, the four QM31 operations, and a bounded loop, at `0xdc` through `0xe2`. `OpZkPrecompile` stays `0xa6`. The script tests cap a loop at 1024 iterations and a nest at 4. The verifier test reads its proof from the transaction payload. The fixture file is 2518190 bytes, with blowup `2^1` and 70 queries. The test prints the mass and does not assert that the mass fits. This desk did not run it. The 78 stays in the section above. The long note is [The STWO opcodes](STUDY.md#the-stwo-opcodes-read-on-10-dec-2026).

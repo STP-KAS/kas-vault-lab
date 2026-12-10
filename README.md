@@ -56,6 +56,7 @@ Each line is the short record. The link is the note for that day: what was done,
 | 9 Dec 2026 | The same public TN10, mergeset blues, read only | [The 6000 blocks of highest blue work held 2909 votes. That is under half, so the window has no price. The text `STP Desk` is not a vote.](STUDY.md#the-blue-work-window-read-on-9-dec-2026) |
 | 9 Dec 2026 | The same public TN10, the same window, read again | [2904 of 6000 still vote, so the window has no price. The lower median moved from 26100 to 26000. 119 votes at 26112 did not hold the old integer.](STUDY.md#the-median-moved-read-on-9-dec-2026) |
 | 10 Dec 2026 | The same public TN10, localhost node, started again | [The fee was 100 sompi per gram in every bucket. A 13-byte vote at 25484 was accepted in a block that already held 8 transactions. No mempool flood was sent.](STUDY.md#back-on-the-node-read-on-10-dec-2026) |
+| 10 Dec 2026 | rusty-kaspa pull request 1195, read only | [Eight draft opcodes check a STWO proof from the transaction payload. The coinbase vote does not enter that queue. The pull request was open, and this node does not have the opcodes.](STUDY.md#the-stwo-opcodes-read-on-10-dec-2026) |
 
 The private devnet has no peers, no DNS seeds, and no UPnP. It is not public TN10 and it is not mainnet. Home ASICs were not pointed at it.
 
@@ -124,6 +125,7 @@ Some earlier sentences were wrong, or too final. The ones that still change how 
 - The 1500 selected parents are a different set from the 6000 blocks of highest blue work. On the later window, 2909 of 6000 vote, which is under the half, so that window has no stored price. The text `STP Desk` is not a vote. The same bytes, counted as votes, would open the window and would still store 26100. [The blue-work window.](STUDY.md#the-blue-work-window-read-on-9-dec-2026)
 - A second count of that window, the same day, is 2904 of 6000. The lower median moved from 26100 to 26000 with the larger count. 119 votes at 26112 did not hold the old integer. 266 votes at 25900 did not pull it down. Zero bytes in the price did not, on the 25900 block, clear the API's miner-info text. The byte `0x90` in the 26000 price did. [The median moved.](STUDY.md#the-median-moved-read-on-9-dec-2026)
 - On 10 Dec 2026 the same node was started again and was synced. Every fee bucket was 100 sompi per gram. A vote at 25484 was accepted in an 8-transaction block, with 0 rejects. The coinbase is not selected by that fee. A mempool flood was not sent. [Back on the node.](STUDY.md#back-on-the-node-read-on-10-dec-2026)
+- On 10 Dec 2026 pull request 1195 was open. It adds `OpBlake2s`, QM31 arithmetic, and a loop of at most 1024, and a test reads a STWO proof from the transaction payload. `OpZkPrecompile` stays where it was. The paper's `zk_tag` still has no bytes. The mass of that proof was printed by a test this desk did not run. The node mining here is still kaspad 2.1.0. [The STWO opcodes.](STUDY.md#the-stwo-opcodes-read-on-10-dec-2026)
 
 The settled lines, including the block-count field, the balance reader, and the five percent run, are in [Pushback, kept on 3 Nov 2026](STUDY.md#pushback-kept-on-3-nov-2026).
 
@@ -132,7 +134,7 @@ The settled lines, including the block-count field, the balance reader, and the 
 | File | What it is |
 | --- | --- |
 | [FINDINGS.md](FINDINGS.md) | The short extract, then the handoff. The earlier long notes were not rewritten |
-| [STUDY.md](STUDY.md) | The argument, from 1 Nov through the reward slice on 9 Nov, the proxy beside the ASIC on 10 Nov, the whole extra on 9 Dec, the blue-work window and the moved median that day, and the node started again on 10 Dec |
+| [STUDY.md](STUDY.md) | The argument, from 1 Nov through the reward slice on 9 Nov, the proxy beside the ASIC on 10 Nov, the whole extra on 9 Dec, the blue-work window and the moved median that day, the node started again on 10 Dec, and the open STWO opcode pull request the same day |
 | [RESULTS.md](RESULTS.md) | What was submitted, and the transaction ids |
 | [ISSUES.md](ISSUES.md) | Each question, and whether the code answers it |
 | [DOORS.md](DOORS.md) | Who orders, and who holds the key |
