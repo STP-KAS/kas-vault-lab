@@ -908,3 +908,11 @@ This is a study. We are not claiming a stablecoin. The sections above stay. Ther
 **Fact.** A classroom till on another desk page used to refuse 0.1 tKAS with "too small at the live price to mint 0.01." At about \$0.0217 per tKAS, 0.1 tKAS invoices 0.217 cents. Integer cents cannot mint 0.01 from that. After the floor raise, POST `/api/1984/guest/convert` amount 0.1 returned 1 cent peg true, local and public Origin. Cafe water then redeemed the leftover to 0. Origin pin is `client.mjs?v=214`. That till is not this repository. Companion logs: STP-KAS/kaspa-ots-note attempt 17/65 and STP-KAS/tn-master finding 170.
 
 **Reasoning.** The whitepaper's mint is still not on this node. A raised classroom lock is still a till rail. It is not a vault covenant, and it is not Kaspa Dollar. This is a study. We are not claiming a stablecoin.
+
+## The classroom covering coin, read on 16 Dec 2026
+
+**Claim.** A funded-tab lock must keep the covering coin when the 87x fee reserve is larger than the leftover dust. A failed swap must stop the Done spinner. That lock is still a till rail. It is not Kaspa Dollar.
+
+**Fact.** A classroom till on another desk page returned gather 0 tKAS on a funded tab while YOU RECEIVE showed 20.68 and the yellow Done spinner kept turning. The 20.68 was the book already on the tab. Parking the only covering coin as the spare left leftover dust under the 21.75 tKAS reserve. After the spare keeps that coin, POST `/api/1984/guest/convert` amount 1 returned 2 cents peg true, local and public Origin. Origin pin is `client.mjs?v=215`. That till is not this repository. Companion logs: STP-KAS/kaspa-ots-note attempt 17/66 and STP-KAS/tn-master finding 171.
+
+**Reasoning.** The whitepaper's mint is still not on this node. A classroom lock that spends a large already-held coin is still a till rail. It is not a vault covenant, and it is not Kaspa Dollar. This is a study. We are not claiming a stablecoin.

@@ -225,3 +225,7 @@ This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint
 ## The classroom swap floor, read on 16 Dec 2026
 
 This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. A 0.1 tKAS lock at about \$0.0217 invoices 0.217 cents, under the integer 0.01 floor. The till raises YOU PAY to the sompi that invoices 1 cent. POST convert amount 0.1 returned 1 cent peg true, local and public Origin. The bank hall has one K Dollar clerk. That till is not this repository. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [The classroom swap floor](STUDY.md#the-classroom-swap-floor-read-on-16-dec-2026).
+
+## The classroom covering coin, read on 16 Dec 2026
+
+This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. A funded-tab swap parked the covering coin as the 87x fee spare and reported gather 0 while YOU RECEIVE showed the existing book. After the spare keeps that coin, POST convert amount 1 returned 2 cents peg true, local and public Origin. A failed lock now hides the yellow Done spinner. That till is not this repository. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [The classroom covering coin](STUDY.md#the-classroom-covering-coin-read-on-16-dec-2026).
