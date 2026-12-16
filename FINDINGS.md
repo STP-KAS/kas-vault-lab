@@ -217,3 +217,7 @@ This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint
 ## The classroom mint bound, read on 16 Dec 2026
 
 This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. Whitepaper v1.1 schedules minting 1 Sep 2027 after audit. The covenants and the KIP-16 opcodes are not on this kaspad 2.1.0. A classroom till locked already-held tKAS and invoiced 43 cents for 20 tKAS and 10 cents for 5 tKAS, four of four local and four of four from public Origin, peg true. filled stayed 79. That till is not this repository. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [The classroom mint bound](STUDY.md#the-classroom-mint-bound-read-on-16-dec-2026).
+
+## The classroom spend bound, read on 16 Dec 2026
+
+This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. Restore 5 of the same 2.1.0 binary listened after Event 41 / 6008. A classroom till then spent the invoice: 20 tKAS locked at 43 cents, cafe water 10 cents from the lock, leftover redeemed to 0, four of four local and four of four from public Origin, peg true. filled stayed 79. That till is not this repository. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [The classroom spend bound](STUDY.md#the-classroom-spend-bound-read-on-16-dec-2026).
