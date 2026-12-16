@@ -856,7 +856,7 @@ This is a study. We are not claiming a stablecoin. The sections above stay. Ther
 
 **Fact.** The supervisor asks for a restart of the node, of the stock miners, or of the vote slots. It exits when the node is down. The 78 tests stay in the section above. This pass did not add one.
 
-**Reasoning.** The 10 Dec notes left both vote processes up. They did not stay up. A silent death is not a reject, and it is not the `STOP_REASON` that closed an earlier run when the WebSocket was gone. The 13-byte extra is still a price a miner put in a payload. It is not a mint of dollars. Miners are paid tKAS coinbase. A vault mint would lock already-held tKAS against a quote. That mint is still not on this node. A classroom invoice on another desk page, named K Dollar, is a till rail. It is not a vault mint, and it is not this study's note. The same window's classroom log is STP-KAS/kaspa-ots-note attempts 17/42 through 17/60 and STP-KAS/tn-master findings 147 through 165. This is a study. We are not claiming a stablecoin.
+**Reasoning.** The 10 Dec notes left both vote processes up. They did not stay up. A silent death is not a reject, and it is not the `STOP_REASON` that closed an earlier run when the WebSocket was gone. The 13-byte extra is still a price a miner put in a payload. It is not a mint of dollars. Miners are paid tKAS coinbase. A vault mint would lock already-held tKAS against a quote. That mint is still not on this node. A classroom invoice on another desk page, named K Dollar, is a till rail. It is not a vault mint, and it is not this study's note. The same window's classroom log is STP-KAS/kaspa-ots-note attempts 17/42 through 17/61 and STP-KAS/tn-master findings 147 through 166. This is a study. We are not claiming a stablecoin.
 
 ## The prune crash, read on 16 Dec 2026
 
@@ -876,3 +876,15 @@ The named root cause is C.
 **Fact.** At 2026-12-16T04:45Z the four vote workers reported 4187, 1441, 1413, and 1016 accepts, 8057 in all, and 0 rejects. The price field was 21381 millionths earlier in that restore, then 21938, 21917, 21920, and 21947 on the four slots. A later read on this write reported 5376, 2049, 2311, and 975 accepts, 10711 in all, and 0 rejects, with prices 21884, 21874, 21884, and 21881. Those counters start when that slot starts. They are this desk's accept counts. They are not a walk of the 6000 blocks of highest blue work. A new `windowHasPrice` was not counted this pass. The transaction that would store the price is still not on this node. The 78 tests stay in the section above. This pass did not add one.
 
 **Reasoning.** The node that mined the 10 Dec priced window did not stay up through prune under this load. Restore 4 did stay up through a completed prune-stats cycle. Stock miners still write `2.1.0/` and are still not votes. The four WASM slots still write the 13-byte extra. Proof of work orders that extra. It does not mint a dollar, and it does not contain the price of KAS. The stored-price proof is still a transaction this kaspad 2.1.0 does not have the opcodes to check. Home ASICs stay. This is a study. We are not claiming a stablecoin.
+
+## The classroom mint bound, read on 16 Dec 2026
+
+This is a study. We are not claiming a stablecoin. The sections above stay. There is no Kaspa Dollar mint on this network.
+
+**Fact.** The published plan is Kaspa Dollar whitepaper v1.1, last updated 22 Nov 2026, Alexander Säfström. Minting is scheduled 1 Sep 2027 after audit. The vault, KSD token, price, and treasury covenants are unpublished. KIP-16 STWO opcodes and KIP-17 covenants are not on live Testnet-10 kaspad 2.1.0. Stored price, the 30-minute halt, the 0.1% oracle fee, and redemption need a proof plus a covenant that this node does not check.
+
+**Fact.** A classroom till on another desk page named Mint K Dollar locked already-held tKAS and invoiced cents at the live quote. Four local posts and four public Origin posts returned HTTP 200, peg true. Twenty tKAS invoiced 43 cents. Five tKAS invoiced 10 cents. filled stayed 79. The ledger field is `poc`. The UI name is K Dollar. That till is not this repository. Companion logs: STP-KAS/kaspa-ots-note attempt 17/61 and STP-KAS/tn-master finding 166.
+
+**Fact.** Four WASM vote slots still write the 13-byte extra. Five stock miners still write `2.1.0/` and are not votes. Restore 4 of the same 2.1.0 binary stayed up. Home ASICs stay. The 78 tests stay in the section above. This pass did not add one. A new `windowHasPrice` was not counted.
+
+**Reasoning.** KVOT mining does not mint dollars into a pool. Miners are paid tKAS coinbase. A vault mint would lock already-held tKAS against a quote. The classroom invoice is that lock as a till rail. It is not a vault covenant, and it is not Kaspa Dollar. The whitepaper's mint is not on this node. This is a study. We are not claiming a stablecoin.
