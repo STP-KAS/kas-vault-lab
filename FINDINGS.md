@@ -233,3 +233,7 @@ This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint
 ## The classroom pool, read on 16 Dec 2026
 
 This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. Highly theoretical. There is no real dollar. A classroom till added a constant-product book of tKAS and K Dollar beside the Shorless vault. A guest can put, buy either side, transfer shares, and take them back. Local mint/put/buy/transfer/take 5 of 5. Public Origin 5 of 5 after restore 6, CORS 204. Origin pin `client.mjs?v=216`. That till is not this repository. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [The classroom pool](STUDY.md#the-classroom-pool-read-on-16-dec-2026).
+
+## The classroom Shorless DEX, read on 16 Dec 2026
+
+This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. Highly theoretical. There is no real dollar. The Shorless vault and the classroom pool together quote every tKAS / K Dollar swap with exact YOU PAY and YOU RECEIVE. Want 5.00 K Dollar names the tKAS cost. Classroom euro is 1:1 with K Dollar, near instant. Local 8 of 8 want-5 plus fiat roundtrip. Public Origin 8 of 8, CORS 204. Origin pin `client.mjs?v=217`. That till is not this repository. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [The classroom Shorless DEX](STUDY.md#the-classroom-shorless-dex-read-on-16-dec-2026).

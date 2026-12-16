@@ -924,3 +924,11 @@ This is a study. We are not claiming a stablecoin. The sections above stay. Ther
 **Fact.** A classroom till on another desk page added a constant-product book of tKAS and K Dollar. First mint of shares is `isqrt(sompi * cents)`. A later buy is `out = y * dx / (x + dx)`. Local mint 20 tKAS = 43 cents peg true, put 5 tKAS plus 43 cents minted 146628 shares, buy 1 tKAS out 7 cents, then transfer and take, 5 of 5, wall 3402 ms. Public Origin 5 of 5 after restore 6 (minted 91642, buy out 5 cents, wall 5229 ms, CORS 204). Origin pin is `client.mjs?v=216`. sixpack `8b09744`. Restore 6 of the same 2.1.0 binary after APPCRASH `0xc0000005`. That till is not this repository. Companion logs: STP-KAS/kaspa-ots-note attempt 17/67 and STP-KAS/tn-master finding 172.
 
 **Reasoning.** The whitepaper's mint is still not on this node. The classroom pool is a till AMM. Stored tKAS is a sleeve, not a UTXO. It is not a vault covenant, and it is not Kaspa Dollar. KVOT mining does not mint dollars into a pool. Highly theoretical. There is no real dollar. This is a study. We are not claiming a stablecoin.
+
+## The classroom Shorless DEX, read on 16 Dec 2026
+
+**Claim.** The Shorless vault and the classroom pool together quote every tKAS / K Dollar swap with exact YOU PAY and YOU RECEIVE. Want 5.00 K Dollar names the tKAS cost. Classroom euro is 1:1 with K Dollar on the till, near instant. That book is still a till AMM. It is not Kaspa Dollar. There is no real dollar.
+
+**Fact.** A classroom till on another desk page added reverse quote `dx = ceil(want * x / (y - want))` so `quoteBuy >= want`. Local eight guests: quotes 8 of 8, want 5.00 buys 8 of 8 each out 500, fiat 8 of 8, fiat-back 8 of 8, wall 23412 ms. YOU PAY 16.54882691 tKAS, YOU RECEIVE 5.00 K Dollar, fiat face 5.00 EUR classroom. Public Origin 8 of 8, wall 26213 ms, CORS 204. Origin pin is `client.mjs?v=217`. sixpack `57a4c48`. That till is not this repository. Companion logs: STP-KAS/kaspa-ots-note attempt 17/68 and STP-KAS/tn-master finding 173.
+
+**Reasoning.** The whitepaper's mint is still not on this node. The Shorless DEX is a till AMM plus a 1:1 euro face. It is not a vault covenant, and it is not Kaspa Dollar. KVOT mining does not mint dollars into a pool. Highly theoretical. There is no real dollar. This is a study. We are not claiming a stablecoin.
