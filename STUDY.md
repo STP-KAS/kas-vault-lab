@@ -1021,3 +1021,63 @@ Stage 17:17:46Z. Last sample 17:53:21Z. Counter is this desk node's accept count
 | Session fee | about 3,071 tKAS |
 
 **A** for the sequence-lock fix and these partial accept counts. **C** for a finished hour, for 2,500 per second, for an inclusion rate during the flood, for a fee policy, for a covenant dollar, or for Kaspa Dollar. This is a study. We are not claiming a stablecoin.
+
+## The node on rusty-kaspa v2.3.0, read on 16 Dec 2026
+
+**Claim.** The private pruned Testnet-10 node can move from rusty-kaspa v2.1.0 to official v2.3.0 on the existing appdir, rebuild the UTXO index, and keep one stock hasher and one vote hasher. That upgrade is not a Kaspa Dollar mint.
+
+**Fact.** Official win64 zip sha256 `c5b2cfac5de85d1e75749b745175a42e6528434a20577d1db65f39fb1d23dd77`. Only `kaspad.exe` was copied. The v2.1.0 binary stayed on disk. Launch used the same appdir and the same flags, plus `--yes`. `--covenant-index` and `--rocksdb-preset` were not added. The appdir was not wiped. Start 18:04:35Z, RPC listen about 18:31Z, synced about 18:32Z. Probe: server 2.3.0, Testnet-10, synced, utxoindex on, 9 peers. The first vote submits on v2.3.0 were rejected as a BigInt nonce outside u64. After the hash loop masked the nonce to 64 bits, vote STATUS rejects were 0. One stock miner, 1 thread. Supervisor `$wanted = 1` and `$wantedStock = 1`. `pace.mjs` was not run. Findings 175–179 were not rewritten. Companion log: STP-KAS/tn-master finding 180 and `docs/ksd-sim-2026-12-16-v230.md`.
+
+**Reasoning.** v2.3.0 rebuilds an older UTXO index from the local consensus database. The vote miner talks to the same RPC the node now type-checks. KVOT is still a 13-byte price vote, not a dollar mint. This is a study. We are not claiming a stablecoin.
+
+## The v2.3.0 swap ceiling, read on 16 Dec 2026
+
+This is a simulation of a Kaspa Dollar shaped exchange on rusty-kaspa v2.3.0. It is not Kaspa Dollar. The whitepaper mint is not on this node. KVOT does not mint it. The classroom till was not the thing submitted.
+
+The desk stand-in is still a 2-input 2-output exchange of two mature coinbase piles, mass 5,286. Companion log: STP-KAS/tn-master findings 181–183 and `docs/ksd-sim-2026-12-16-v230.md`.
+
+### What
+
+Quiet exchange, record 18:35:39Z: three collateral piles then one exchange, mass 5,286, fee 528,600 sompi, included in 546 ms. Mempool 0.
+
+Burst, record 18:35:52Z: 2,000 exchanges accepted, 0 rejects, all 2,000 included, mempool ended 7.
+
+Thirty seconds, record 18:36:15Z: 29,500 accepted at 982/s, 4 immature rejects, 22,795 included during the pipe (about 760/s). The next 20 seconds included 6,705 more. Still waiting 0. Mempool ended 0 after peaking at 6,306. From 8 seconds on, 2-second inclusion slices were 528 to 960 per second, median about 817.
+
+### Why
+
+On v2.3.0, with no fee policy, this node still accepted more of these exchanges than it included, so the mempool of the swaps themselves climbed. Inclusion during that pipe was higher than the 2.1.0 thirty-second hold the same day (about 504/s, 3,496 still waiting). Those two holds are not a controlled A/B. Public Testnet-10 miners also include. A full block holds 94 of these (500,000 / 5,286). That arithmetic is not a measured block rate.
+
+### How
+
+Desk wallet, already-running v2.3.0 node, four submit clients, batches of 64, fee fixed at 100 sompi per gram. One stock miner and one vote miner. Counter is this desk node's accept and inclusion. Not Pulse's count.
+
+**A** for this node's counts at the floor on v2.3.0. **C** for a covenant dollar or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
+
+## Fee competition on v2.3.0, read on 16 Dec 2026
+
+This is the same simulation. It is not Kaspa Dollar. The whitepaper mint is not on this node. The classroom till was not the thing submitted. `pace.mjs` was not run. The halted 2.1.0 hour was not started again. Companion log: STP-KAS/tn-master findings 184–186 and `docs/ksd-sim-2026-12-16-v230.md`.
+
+### Fixes
+
+The first competition starts stored the unsigned transaction id after the sequence field was changed, so virtual-chain matches stayed at 0 while the mempool drained to 0. The runner then stored the id the node returned on submit. Every swap input sequence is the lock-time-disabled bit. Two destinations.
+
+### What
+
+Three bounded pipes. Payments are 1-input 1-output, mass 1,690. Swaps are the mass-5,286 exchange. Eight payment clients, four swap clients.
+
+Floor, record 18:41:37Z, 45 s: both at 100 sompi per gram. Payments 37,216 accepted at 798/s, 32,502 included at stop. Swaps 27,136 accepted at 582/s, 23,335 included at stop. About 87 percent and 86 percent included while the pipe was open. Mempool peak 9,792. Ordinary quote moved 160 to 183. Priority 233 to 419. After 20 s settle, waiting 0.
+
+High, record 18:42:46Z, stopped at mempool 20,646 in 38.4 s: payments at 100, swaps at 500. Payments included at stop 12,296 of 31,968 (38 percent). Swaps included at stop 22,424 of 23,520 (95 percent). Priority 791 to 1,136.
+
+Auto, record 18:43:47Z, stopped at mempool 20,514 in 30.3 s: payments at 100, swaps follow this node's priority quote every 2 s, cap 6,000. Swap feerate 100 → 6,000. Payments included at stop 6,243 of 25,664 (24 percent). Swaps included at stop 17,155 of 18,560 (92 percent). After the swap sat at 6,000, several 2-second payment inclusion slices were 0, 1, or 2 while swap slices stayed about 1,200 to 1,500. Ordinary quote rose to 1,546. Priority rose to 13,065. After settle, waiting 0.
+
+### Why
+
+A dollar people pay with has to keep clearing when other transactions compete. At the same floor, the two shapes shared inclusion and the mempool filled. A swap that paid 5× the floor, or that followed the live priority quote, took block space from the cheap payments while the pipe was open. Eventual inclusion of both shapes was still 100 percent after a 20-second settle, because these windows were short. The protection measured here is time-to-include under congestion. On this v2.3.0 node the fee estimate moved under load. On the 2.1.0 hour the same day the quote stayed 100.
+
+### How
+
+Already-running v2.3.0 node, one stock miner, one vote miner, mempool cap 20,000, fee cap 6,000. Counter is this desk node's accept and inclusion. Not Pulse's count.
+
+**A** for the included-at-stop splits and for the monitor following the live quote to 6,000. **C** for an uncapped fee, a one-hour load, a covenant dollar, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
