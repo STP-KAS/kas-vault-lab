@@ -979,3 +979,45 @@ Desk wallet, already-running Testnet-10 node, four submit clients, batches of 64
 | Thirty seconds | 17:03:59Z | 29,692 | 15,110 during the pipe, 26,196 after 20 s more | 3,476 | 100 |
 
 **A** for this node's counts at the floor. **C** for a covenant dollar, a fee policy, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
+
+## The halted fee-floor hour, read on 16 Dec 2026
+
+This is the same simulation. It is not Kaspa Dollar. The whitepaper mint is not on this node. The classroom till was not the thing submitted. The fee stayed at 100 sompi per gram. The node was not restarted and was not upgraded in this pass. Companion log: STP-KAS/tn-master finding 179 and `docs/ksd-sim-2026-12-16.md`.
+
+### Fixes
+
+The first start sent both exchange outputs to one address and logged no reject string. At second 82: 51,048 payments accepted, 0 payment rejects, about 622 per second, 6,412 exchanges accepted, 18,875 exchange rejects, mempool 698, eight clients. The desk stopped it.
+
+The second start used two destinations. The signer numbered input sequence from zero, so the second input carried a one-block relative lock. The node rejected those exchanges because a sequence lock condition was not met. At second 131: 102,856 payments, 3 immature payment rejects, about 786 per second, 7,758 exchanges accepted, 19,077 exchange rejects (936 failed to build, 18,141 failed to submit), mempool 907, thirty-two clients. The desk stopped it.
+
+The third start set every exchange input sequence to the lock-time-disabled bit before signing. Exchange submit failures stayed at 0. The remaining rejects were builds under the dust line. Those coins were returned to the pool.
+
+### What
+
+One unfinished hour. Ordinary payments beside the mass-5,286 exchange. Payment aim 2,500 per second. The pipe held about 400 to 700 payments per second, and about 95 exchange accepts per second, with no exchange submit rejects after the sequence fix.
+
+### Why
+
+This is the unprotected case: the exchange at the floor while other transactions compete. The operator stopped the sender at second 2,127 of 3,600. Inclusion of these exchanges was not measured, so this note does not say whether they cleared. A fee policy was not run.
+
+### How
+
+Thirty-two payment clients, eight exchange workers, quote 100, one stock miner, one vote miner. The sender did not stop for an empty coin pool, low memory, a reject storm, or an unsynced node. After the stop the sender was gone. The node and both miners were still up. CPU was 24.
+
+### RTC
+
+Stage 17:17:46Z. Last sample 17:53:21Z. Counter is this desk node's accept counts. Not Pulse's count.
+
+| Counter | Value |
+| --- | ---: |
+| Payments accepted | 853,885 |
+| Payment rejects | 9, immature |
+| Last payment rate | 401/s |
+| Exchanges accepted | 202,506 |
+| Exchange rejects | 47,198, all build failures |
+| Exchange submit failures | 0 |
+| Mempool | 589 |
+| Template transactions | 33 |
+| Session fee | about 3,071 tKAS |
+
+**A** for the sequence-lock fix and these partial accept counts. **C** for a finished hour, for 2,500 per second, for an inclusion rate during the flood, for a fee policy, for a covenant dollar, or for Kaspa Dollar. This is a study. We are not claiming a stablecoin.
