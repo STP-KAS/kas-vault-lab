@@ -237,3 +237,7 @@ This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint
 ## The classroom Shorless DEX, read on 16 Dec 2026
 
 This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. Highly theoretical. There is no real dollar. The Shorless vault and the classroom pool together quote every tKAS / K Dollar swap with exact YOU PAY and YOU RECEIVE. Want 5.00 K Dollar names the tKAS cost. Classroom euro is 1:1 with K Dollar, near instant. Local 8 of 8 want-5 plus fiat roundtrip. Public Origin 8 of 8, CORS 204. Origin pin `client.mjs?v=217`. That till is not this repository. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [The classroom Shorless DEX](STUDY.md#the-classroom-shorless-dex-read-on-16-dec-2026).
+
+## The classroom DexCore analog, read on 16 Dec 2026
+
+This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. Highly theoretical. There is no real dollar. Sutton's DEX that passes for a DEX is argent-playground DexCore/DexPair, a draft whole-lot fixed-ratio demo. A classroom till added a DexCore registry and DexPair ratio pairs with partial fills beside the Shorless AMM. Local DexCore 4 of 4. Public Origin 4 of 4, CORS 204. Origin pin `client.mjs?v=218`. That till is not this repository. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [The classroom DexCore analog](STUDY.md#the-classroom-dexcore-analog-read-on-16-dec-2026).
