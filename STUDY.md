@@ -916,3 +916,11 @@ This is a study. We are not claiming a stablecoin. The sections above stay. Ther
 **Fact.** A classroom till on another desk page returned gather 0 tKAS on a funded tab while YOU RECEIVE showed 20.68 and the yellow Done spinner kept turning. The 20.68 was the book already on the tab. Parking the only covering coin as the spare left leftover dust under the 21.75 tKAS reserve. After the spare keeps that coin, POST `/api/1984/guest/convert` amount 1 returned 2 cents peg true, local and public Origin. Origin pin is `client.mjs?v=215`. That till is not this repository. Companion logs: STP-KAS/kaspa-ots-note attempt 17/66 and STP-KAS/tn-master finding 171.
 
 **Reasoning.** The whitepaper's mint is still not on this node. A classroom lock that spends a large already-held coin is still a till rail. It is not a vault covenant, and it is not Kaspa Dollar. This is a study. We are not claiming a stablecoin.
+
+## The classroom pool, read on 16 Dec 2026
+
+**Claim.** A classroom incremental pool can store tKAS and K Dollar beside the Shorless vault. A guest can put, buy either side, transfer shares, and take them back. That pool is still a till book. It is not Kaspa Dollar. There is no real dollar.
+
+**Fact.** A classroom till on another desk page added a constant-product book of tKAS and K Dollar. First mint of shares is `isqrt(sompi * cents)`. A later buy is `out = y * dx / (x + dx)`. Local mint 20 tKAS = 43 cents peg true, put 5 tKAS plus 43 cents minted 146628 shares, buy 1 tKAS out 7 cents, then transfer and take, 5 of 5, wall 3402 ms. Public Origin 5 of 5 after restore 6 (minted 91642, buy out 5 cents, wall 5229 ms, CORS 204). Origin pin is `client.mjs?v=216`. sixpack `8b09744`. Restore 6 of the same 2.1.0 binary after APPCRASH `0xc0000005`. That till is not this repository. Companion logs: STP-KAS/kaspa-ots-note attempt 17/67 and STP-KAS/tn-master finding 172.
+
+**Reasoning.** The whitepaper's mint is still not on this node. The classroom pool is a till AMM. Stored tKAS is a sleeve, not a UTXO. It is not a vault covenant, and it is not Kaspa Dollar. KVOT mining does not mint dollars into a pool. Highly theoretical. There is no real dollar. This is a study. We are not claiming a stablecoin.

@@ -229,3 +229,7 @@ This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint
 ## The classroom covering coin, read on 16 Dec 2026
 
 This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. A funded-tab swap parked the covering coin as the 87x fee spare and reported gather 0 while YOU RECEIVE showed the existing book. After the spare keeps that coin, POST convert amount 1 returned 2 cents peg true, local and public Origin. A failed lock now hides the yellow Done spinner. That till is not this repository. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [The classroom covering coin](STUDY.md#the-classroom-covering-coin-read-on-16-dec-2026).
+
+## The classroom pool, read on 16 Dec 2026
+
+This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. Highly theoretical. There is no real dollar. A classroom till added a constant-product book of tKAS and K Dollar beside the Shorless vault. A guest can put, buy either side, transfer shares, and take them back. Local mint/put/buy/transfer/take 5 of 5. Public Origin 5 of 5 after restore 6, CORS 204. Origin pin `client.mjs?v=216`. That till is not this repository. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [The classroom pool](STUDY.md#the-classroom-pool-read-on-16-dec-2026).
