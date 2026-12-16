@@ -1123,3 +1123,27 @@ Retuned auto, record 19:11:11Z, stop time, 181 s: two bumps, 100 → 200 at 18 s
 Swap only at 500, record 19:24:18Z, stop time, 180 s: 172,256 at 957/s, included at stop 148,080 (86 percent). Mempool peaked 25,326. With payments also submitting, the same swap lane offered about 537/s and included 97 percent. Absolute inclusion was higher without the payment flood.
 
 **A** for the 181 s retuned-auto hold and the later 180 s included-at-stop splits. **C** for an uncapped fee, a one-hour load, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
+
+## Combined hold halted for the node update, read on 16 Dec 2026
+
+This is the same simulation. It is not Kaspa Dollar. The whitepaper mint is not on this node. `pace.mjs` was not run. The halted 2.1.0 hour was not started again. Companion log: STP-KAS/tn-master finding 195 and `docs/ksd-sim-2026-12-16-v230.md`.
+
+### What
+
+Flood, a 1-in-2-out mint analog, the mass-5,286 swap, and classroom till mint together, fees fixed, two senders, aimed at 30 minutes. The pipe was cut because public Testnet-10 was on a node update and people were already seeing issues.
+
+### Why
+
+Filling the public mempool during someone else's node update is the wrong test. The same combined hold is scheduled 17 Dec 2026 18:00 local (17:00Z), through about 20:00 local: 30 min fees fixed, then 30 min auto-fee so mint and swap do not sit in the mempool.
+
+### How
+
+`hold30.mjs`, STOP file, both senders killed. After the cut, miners were to rise from 1 stock + 1 vote to 5 stock + 4 vote, aiming at least 30 percent of Testnet-10 hashrate.
+
+### RTC
+
+Two-sender record 19:55:28Z. Halt about 20:04Z. 491 s. Combined flood+swap+mint acknowledged 838,134. Early combined ack about 3,016/s. Classroom till mint 300 ok, 0 fail. Mempool about 463,000 at halt.
+
+Raising miners on that mempool coincided with kaspad APPCRASH 0xc0000005 on the live v2.3.0 process. Miners were stopped. The same binary started again on the same appdir with `--yes`. IBD completed. Probe: 2.3.0, synced, mempool 2, fee 100. The mempool is not saved across restart. 5 stock + 4 vote start only after that node is quiet. Home ASICs were not pointed here.
+
+**A** for the halt, the 491 s counts, and the crash. **C** for a finished 30-minute hold, a measured 30 percent hashrate share, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
