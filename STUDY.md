@@ -940,3 +940,42 @@ This is a study. We are not claiming a stablecoin. The sections above stay. Ther
 **Fact.** Sutton's sources are argent-playground `ag/dex/dex.ag` and `src/bin/dex_asset.rs`. Whole-lot rule is `quote_payment * den == base_reserve * num`. Fees, partial fills, change lots, and slippage are outside that demo. KasLens W29: trading logic deliberately incomplete. December Core R&D extraction 16466–17081 has no DEX talk. October talk is Sutton playground PR #7 (t.me/kasparnd/16135) and IzioDev co_spent (t.me/kasparnd/16141). A classroom till on another desk page added `quoteRatioOut = (pay * den) / num` and reverse `quoteRatioPay = ceil(want * num / den)` so a want fills. Local four guests: register kas-fiat already, mint 200 tKAS = 427 cents peg true, pair-put 20 tKAS + 2.00, want 1.00 YOU PAY 10 tKAS YOU RECEIVE 1.00 EUR classroom, move 10 tKAS to the AMM, 4 of 4, wall 12493 ms. Public Origin 4 of 4, mint 426 cents, each buy out 100, wall 12945 ms, CORS 204. Origin pin is `client.mjs?v=218`. sixpack `ff9387d`. That till is not this repository. Companion logs: STP-KAS/kaspa-ots-note attempt 17/69 and STP-KAS/tn-master finding 174.
 
 **Reasoning.** The whitepaper's mint is still not on this node. DexCore and DexPair are unpublished Argent covenants. Live TN10 is kaspad 2.1.0. The classroom analog is a till registry beside the Shorless AMM. It is not a vault covenant, and it is not Kaspa Dollar. Highly theoretical. There is no real dollar. This is a study. We are not claiming a stablecoin.
+
+## The fee-floor swap rate, read on 16 Dec 2026
+
+This is a simulation of a Kaspa Dollar shaped exchange. It is not Kaspa Dollar. The whitepaper mint is not on this node. KVOT does not mint it. The classroom till was not the thing submitted in these four runs.
+
+The operator's reason: a dollar people pay with has to keep clearing when the block is full and when other transactions compete. The desk stand-in is a 2-input 2-output exchange of two mature coinbase piles, mass 5,286, the same mass as the 10 Dec swap stand-in. Both directions are the two outputs. The fee stayed at 100 sompi per gram. The node already running was not restarted. One stock miner and one vote miner stayed up. They are separate. RTC means the result, the time, and the counter. Companion log: STP-KAS/tn-master findings 175–178 and `docs/ksd-sim-2026-12-16.md`.
+
+### Fixes
+
+The quiet run failed from the wrong directory, then exited 0 from the runner directory. Waves of 500 ended in about a tenth of a second, which is an accept burst and not an inclusion ceiling, so the next run held the pipe open. That hold had only 24,000 inputs loaded and stopped at 12.5 seconds. The 30-second run loaded enough inputs. Four immature-coinbase rejects were counted and were not a fee reject.
+
+### What
+
+Run 1, record 16:53:59Z: three collateral piles, mass 1,690 / 4,874 / 17,242, included in 1,089 / 961 / 955 ms, then one exchange, mass 5,286, fee 528,600 sompi, included in 403 ms. Mempool 0. Those piles are a mint stand-in for about 117.69 tKAS at 250 percent of the live quote. They are not a dollar mint.
+
+Run 2, record 16:59:52Z: 1,998 exchanges accepted, 2 immature rejects, all 1,998 included, mempool back to 0. The tenth-second slices reported 5,000 to 7,042 accepts per second. That slice is too short to be a ceiling.
+
+Run 3, between those two record times: 11,996 accepted at 958/s, 4 immature rejects, 5,659 included while the pipe was open, all 11,996 included after 15 seconds. The mempool was still climbing when the loaded coins ran out.
+
+Run 4, record 17:03:59Z: 29,692 accepted at 989/s, 4 immature rejects, 15,110 included during the 30 seconds (about 504/s). The next 20 seconds included 11,086 more. 3,496 were still waiting. Mempool ended at 3,476 after peaking at 13,271 on the 28-second sample. From 8 seconds on, 2-second inclusion slices were 367 to 726 per second, median about 520. CPU after the run was 32.
+
+### Why
+
+At the floor, with no fee policy, this node accepted about twice as many of these exchanges as it included. The mempool filled with the swaps themselves. That is the congestion a simulated dollar has to survive. A full block holds 94 of them (500,000 / 5,286). That arithmetic is not a measured block rate. Protection, which these runs do not test, is to read the network and set the fee before submit so the exchange is taken into a template instead of sitting. Spam, here, means a large number of cheap transactions using the block mass.
+
+### How
+
+Desk wallet, already-running Testnet-10 node, four submit clients, batches of 64, fee fixed at the ordinary 100 sompi per gram. The quote stayed 100. No fee bump. Counter is this desk node's accept and inclusion. Not Pulse's count.
+
+### RTC
+
+| Run | Clock | Accepted | Included | Mempool at the end | Fee |
+| --- | --- | ---: | ---: | ---: | --- |
+| Quiet exchange | 16:53:59Z | 4 (3 piles + 1 exchange) | 4 | 0 | 100 sompi/gram |
+| Burst | 16:59:52Z | 1,998 | 1,998 | 0 | 100 |
+| Short hold | before 17:03:59Z | 11,996 | 11,996 after 15 s | 0 | 100 |
+| Thirty seconds | 17:03:59Z | 29,692 | 15,110 during the pipe, 26,196 after 20 s more | 3,476 | 100 |
+
+**A** for this node's counts at the floor. **C** for a covenant dollar, a fee policy, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
