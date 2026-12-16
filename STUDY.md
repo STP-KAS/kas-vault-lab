@@ -1081,3 +1081,45 @@ A dollar people pay with has to keep clearing when other transactions compete. A
 Already-running v2.3.0 node, one stock miner, one vote miner, mempool cap 20,000, fee cap 6,000. Counter is this desk node's accept and inclusion. Not Pulse's count.
 
 **A** for the included-at-stop splits and for the monitor following the live quote to 6,000. **C** for an uncapped fee, a one-hour load, a covenant dollar, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
+
+## Scale fee competition on v2.3.0, read on 16 Dec 2026
+
+This is the same simulation at a longer hold. It is not Kaspa Dollar. The whitepaper mint is not on this node. The classroom till was not the thing submitted. `pace.mjs` was not run. The halted 2.1.0 hour was not started again. Companion log: STP-KAS/tn-master findings 187–190 and `docs/ksd-sim-2026-12-16-v230.md`.
+
+### Fixes
+
+The first 180 s floor finished on time. The first 500-sompi high hold stopped at 64.7 s because the loader only took mature coinbase on the home address, and the floor run had already spent most of that slice. The auto start then lasted 2.1 s with 80 transactions. The loader was changed to take mature coinbase and mature non-coinbase from the home address and eight receive addresses, and to sign each input with that output's key. Sequence stays the lock-time-disabled bit. Auto was changed to double at most once per 2 s when the mempool is at least 2,500 and the swap backlog is at least 1,500, cap 12,000. It no longer jumps straight to the priority quote.
+
+### What
+
+Four bounded pipes. Payments are 1-input 1-output, mass 1,690. Swaps are the mass-5,286 exchange. Eight payment clients, four swap clients. Aim 180 s. Mempool cap 80,000. Settle 60 s.
+
+Floor, record 18:52:25Z, 180.1 s, stop time: both at 100 sompi per gram. Payments 132,800 accepted at 738/s, included at stop 131,813 (99 percent). Swaps 94,592 accepted at 525/s, included at stop 93,766 (99 percent). Rejects 0. Mempool peaked 18,728 at 81 s, then 1,693 at 180 s. Ordinary quote 151 to 188. After settle, waiting 0.
+
+High, record 18:56:28Z, stop no-coins at 64.7 s: payments at 100, swaps at 500, on the spent coinbase slice. Payments included at stop 3,988 of 65,537 (6 percent). Swaps included at stop 49,298 of 61,790 (80 percent). Mempool 71,952. After settle, waiting 0.
+
+Auto after recycle, record 19:00:42Z, stop mempool 81,207 at 82.8 s. Coins loaded 400,000. Payments 90,848 at 1,097/s, included at stop 31,374 (35 percent). Swaps 76,928 at 929/s, included at stop 55,417 (72 percent). Swap feerate 100 → 200 → 400 → 800 → 1,600 → 3,200 → 6,400 → 12,000 by second 14. Ordinary quote to 7,489. Priority to 63,307. After settle, waiting 0.
+
+High after recycle, record 19:03:43Z, stop mempool 80,059 at 76.8 s. Payments at 100: 83,968 at 1,093/s, included at stop 26,269 (31 percent). Swaps at 500: 71,008 at 924/s, included at stop 48,774 (69 percent). Ordinary quote 196 to 301. Priority 1,067 to 2,540. After settle, waiting 0. Mempool end 0.
+
+### Why
+
+A 45 s floor window was still climbing. At 180 s the mixed floor traffic filled the mempool for about a minute, then inclusion caught the pipe. A swap that paid 5× the floor, or that doubled when the backlog crossed 1,500, took block space from cheap payments while the pipe was open. Eventual inclusion of both shapes was still 100 percent after 60 s settle, including an 80,000 mixed mempool. The 1,500-swap backlog fired on the first samples at this offer rate, so the monitor still reached the cap in 14 s, in 2× steps instead of one jump. The protection counted here is inclusion during the pipe, not whether a cheap payment is lost forever.
+
+### How
+
+Already-running v2.3.0 node, one stock miner, one vote miner, mempool cap 80,000, fee cap 12,000. Counter is this desk node's accept and inclusion. Not Pulse's count.
+
+**A** for the 180 s floor counts, the recycle load, and the included-at-stop splits. **C** for an uncapped fee, a one-hour load, a covenant dollar, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
+
+The 1,500-swap backlog at this offer rate is about two seconds of ack, so that auto still reached 12,000 by second 14. Auto was then changed to wait 8 s, cool 8 s between 2× steps, and need two consecutive lag samples. Companion log: STP-KAS/tn-master findings 191–194.
+
+Retuned auto, record 19:11:11Z, stop time, 181 s: two bumps, 100 → 200 at 18 s, 200 → 400 at 55 s, then 400 to the end. Payments 155,328 at 858/s, included at stop 89,214 (57 percent). Swaps 107,456 at 594/s, included at stop 100,086 (93 percent). Mempool peaked 74,028. After settle, waiting 0.
+
+200 vs 100, record 19:15:36Z, stop time, 181.1 s: payments included at stop 117,430 of 152,928 (77 percent). Swaps included at stop 90,225 of 99,168 (91 percent). Mempool peaked 45,258.
+
+500 vs 200, record 19:19:52Z, stop time, 181.6 s: payments at 200 included at stop 108,813 of 152,608 (71 percent). Swaps at 500 included at stop 94,743 of 97,600 (97 percent). Mempool peaked 49,129.
+
+Swap only at 500, record 19:24:18Z, stop time, 180 s: 172,256 at 957/s, included at stop 148,080 (86 percent). Mempool peaked 25,326. With payments also submitting, the same swap lane offered about 537/s and included 97 percent. Absolute inclusion was higher without the payment flood.
+
+**A** for the 181 s retuned-auto hold and the later 180 s included-at-stop splits. **C** for an uncapped fee, a one-hour load, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
