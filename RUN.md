@@ -55,3 +55,7 @@ node script/tn10.mjs run
 `node script/tn10.mjs run` creates fresh testnet-10 keys under `.local/`, asks a public faucet for tKAS, and writes txids to `results/`. Those directories are gitignored. The driver prints addresses and txids. It does not print private keys.
 
 Read `DESIGN.md` for the covenant rules, `ECONOMICS.md` and `PROPOSALS.md` for the square, `LIMITS.md` for what this cannot be, and `RESULTS.md` for what the node accepted.
+
+## Vote pool, 15-16 Dec 2026
+
+The 9-10 Dec vote workers are the same 13-byte extra. A stock kaspad 2.1.0 template still writes `2.1.0/` in front. A worker can die with no `STOP_REASON` in its log. A desk supervisor restarts the missing slot, at most six times in ten minutes. A Create that names only `pwsh` dies at once. The full path of pwsh is required. Home ASICs stay. Do not start a second kaspad. There is no Kaspa Dollar mint on this network. The long notes are [The silent vote slot](STUDY.md#the-silent-vote-slot-read-on-15-dec-2026) and [The prune crash](STUDY.md#the-prune-crash-read-on-16-dec-2026).

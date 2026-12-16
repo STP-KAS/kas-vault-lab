@@ -845,3 +845,34 @@ This is a study. We are not claiming a stablecoin. The sections above stay. Ther
 **Fact.** One swap spent the first two of those payments. It has 2 inputs and 2 outputs. The overall mass was 5286. The fee was 528600 sompi, which is that mass times 100. The id appeared in a virtual-chain notification on this node. The wait was 1471 milliseconds. The hour above included this same overall mass when the fee was 528600 sompi, and it rejected a fee of 5286 sompi because the node required 515400 sompi for compute mass 5154. This pass did not measure that compute mass again. The report was written at 2026-12-10T22:08:53Z. A read after that report showed the same node synced, virtual DAA 646048411, with 8 peers. The 78 tests stay in the section above. This pass did not add one.
 
 **Reasoning.** The page's mint locks 250 percent of the dollar amount. At this mean that lock is 101.27197601 KAS, so one coinbase does not cover one dollar. The payment that does cover it gathers many coinbases, and on an empty mempool this node included all three, in 1029 to 1745 milliseconds. The swap of two of those piles has the same overall mass the hour already included, and this node included it in 1471 milliseconds. These fees are Kaspa relay fees. The page's fee on a priced action is 0.1 percent of the dollar value, with a floor of one KAS. One thousand divided by 24686 is 0.0405 KAS, so that floor is the fee the page would charge on one dollar. The four fees here are 0.327818 KAS, 0.365002 KAS, 0.365002 KAS, and 0.005286 KAS. The vote the miners were still writing sat 48 millionths under the mean the lock used. That distance sits inside the paper's 2 percent. The node does not consult that band when it accepts a payment. The coinbase vote does not enter this queue. These payments do. An empty mempool is the quiet case. The congestion readings stay in the sections above. The price is still a number a miner put in a payload. Proof of work orders that number. It does not contain the price of KAS. This is a study. We are not claiming a stablecoin.
+
+## The silent vote slot, read on 15 Dec 2026
+
+This is a study. We are not claiming a stablecoin. The sections above stay. There is no Kaspa Dollar mint on this network.
+
+**Fact.** The same localhost kaspad 2.1.0 was still the public Testnet-10 node. Four workers wrote the 13-byte vote, `KVOT`, version 1, and the 8-byte price in millionths. Five stock miners hashed beside them. A stock template from kaspad 2.1.0 still writes `2.1.0/` in front of the miner's extra. Those five extras are not votes.
+
+**Fact.** A vote worker can leave with no `STOP_REASON` in its log. The other workers keep hashing. A desk supervisor starts a replacement slot. It starts at most six missing slots in ten minutes. That cap was not reached. A Create that names only `pwsh` dies at once. The full path of pwsh is required. Home ASICs stay on their current work. A second kaspad was not started.
+
+**Fact.** The supervisor asks for a restart of the node, of the stock miners, or of the vote slots. It exits when the node is down. The 78 tests stay in the section above. This pass did not add one.
+
+**Reasoning.** The 10 Dec notes left both vote processes up. They did not stay up. A silent death is not a reject, and it is not the `STOP_REASON` that closed an earlier run when the WebSocket was gone. The 13-byte extra is still a price a miner put in a payload. It is not a mint of dollars. Miners are paid tKAS coinbase. A vault mint would lock already-held tKAS against a quote. That mint is still not on this node. A classroom invoice on another desk page, named K Dollar, is a till rail. It is not a vault mint, and it is not this study's note. The same window's classroom log is STP-KAS/kaspa-ots-note attempts 17/42 through 17/60 and STP-KAS/tn-master findings 147 through 165. This is a study. We are not claiming a stablecoin.
+
+## The prune crash, read on 16 Dec 2026
+
+This is a study. We are not claiming a stablecoin. The sections above stay. There is no Kaspa Dollar mint on this network.
+
+**Fact.** Windows Application event 1000 recorded four kaspad APPCRASH exits, exception 0xc0000005, while Header and Block pruning was running:
+
+- 2026-12-15T23:27:44Z, fault offset 0x1786a70, last prune line traversed 282000
+- 2026-12-15T23:35:34Z, fault offset 0x197c1ca, last prune line traversed 188000
+- 2026-12-16T00:06:04Z, fault offset 0x197c1ca, last prune line traversed 158000
+- 2026-12-16T00:12:17Z, fault offset 0x185e3a9, last prune line traversed 229000
+
+The named root cause is C.
+
+**Fact.** The fourth restore used the same kaspad 2.1.0 binary, the same appdir, and the same listen. It listened at about 2026-12-16T00:13:23Z. A prune-stats line at 2026-12-16T01:19:32.220+01:00 recorded proof size 98540, unique headers in proof and windows 312292, and pruning points in history 2287. At 2026-12-16T04:45Z that process was still up, about 4.5 hours. A later read on this write found the same process still listening. No newer APPCRASH was in the five hours before that later read.
+
+**Fact.** At 2026-12-16T04:45Z the four vote workers reported 4187, 1441, 1413, and 1016 accepts, 8057 in all, and 0 rejects. The price field was 21381 millionths earlier in that restore, then 21938, 21917, 21920, and 21947 on the four slots. A later read on this write reported 5376, 2049, 2311, and 975 accepts, 10711 in all, and 0 rejects, with prices 21884, 21874, 21884, and 21881. Those counters start when that slot starts. They are this desk's accept counts. They are not a walk of the 6000 blocks of highest blue work. A new `windowHasPrice` was not counted this pass. The transaction that would store the price is still not on this node. The 78 tests stay in the section above. This pass did not add one.
+
+**Reasoning.** The node that mined the 10 Dec priced window did not stay up through prune under this load. Restore 4 did stay up through a completed prune-stats cycle. Stock miners still write `2.1.0/` and are still not votes. The four WASM slots still write the 13-byte extra. Proof of work orders that extra. It does not mint a dollar, and it does not contain the price of KAS. The stored-price proof is still a transaction this kaspad 2.1.0 does not have the opcodes to check. Home ASICs stay. This is a study. We are not claiming a stablecoin.
