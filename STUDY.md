@@ -856,7 +856,7 @@ This is a study. We are not claiming a stablecoin. The sections above stay. Ther
 
 **Fact.** The supervisor asks for a restart of the node, of the stock miners, or of the vote slots. It exits when the node is down. The 78 tests stay in the section above. This pass did not add one.
 
-**Reasoning.** The 10 Dec notes left both vote processes up. They did not stay up. A silent death is not a reject, and it is not the `STOP_REASON` that closed an earlier run when the WebSocket was gone. The 13-byte extra is still a price a miner put in a payload. It is not a mint of dollars. Miners are paid tKAS coinbase. A vault mint would lock already-held tKAS against a quote. That mint is still not on this node. A classroom invoice on another desk page, named K Dollar, is a till rail. It is not a vault mint, and it is not this study's note. The same window's classroom log is STP-KAS/kaspa-ots-note attempts 17/42 through 17/64 and STP-KAS/tn-master findings 147 through 169. This is a study. We are not claiming a stablecoin.
+**Reasoning.** The 10 Dec notes left both vote processes up. They did not stay up. A silent death is not a reject, and it is not the `STOP_REASON` that closed an earlier run when the WebSocket was gone. The 13-byte extra is still a price a miner put in a payload. It is not a mint of dollars. Miners are paid tKAS coinbase. A vault mint would lock already-held tKAS against a quote. That mint is still not on this node. A classroom invoice on another desk page, named K Dollar, is a till rail. It is not a vault mint, and it is not this study's note. The same window's classroom log is STP-KAS/kaspa-ots-note attempts 17/42 through 17/65 and STP-KAS/tn-master findings 147 through 170. This is a study. We are not claiming a stablecoin.
 
 ## The prune crash, read on 16 Dec 2026
 
@@ -900,3 +900,11 @@ This is a study. We are not claiming a stablecoin. The sections above stay. Ther
 **Fact.** Eight guests in parallel still 8 of 8 local and 8 of 8 public Origin: four minted 20 tKAS and bought water, four minted 200 tKAS and bought coffee, then all eight redeemed the leftover to 0, peg true. Companion logs: STP-KAS/kaspa-ots-note attempt 17/64 and STP-KAS/tn-master finding 169.
 
 **Reasoning.** The whitepaper's mint is still not on this node. Spend of the classroom invoice is still a till rail. It is not a vault covenant, and it is not Kaspa Dollar. KVOT mining does not mint dollars into a pool. This is a study. We are not claiming a stablecoin.
+
+## The classroom swap floor, read on 16 Dec 2026
+
+**Claim.** A 0.1 tKAS lock at the live quote is below one cent, so the till raises YOU PAY to the sompi that invoices 0.01. The bank hall has one K Dollar clerk. That lock is still a till rail. It is not Kaspa Dollar.
+
+**Fact.** A classroom till on another desk page used to refuse 0.1 tKAS with "too small at the live price to mint 0.01." At about \$0.0217 per tKAS, 0.1 tKAS invoices 0.217 cents. Integer cents cannot mint 0.01 from that. After the floor raise, POST `/api/1984/guest/convert` amount 0.1 returned 1 cent peg true, local and public Origin. Cafe water then redeemed the leftover to 0. Origin pin is `client.mjs?v=214`. That till is not this repository. Companion logs: STP-KAS/kaspa-ots-note attempt 17/65 and STP-KAS/tn-master finding 170.
+
+**Reasoning.** The whitepaper's mint is still not on this node. A raised classroom lock is still a till rail. It is not a vault covenant, and it is not Kaspa Dollar. This is a study. We are not claiming a stablecoin.

@@ -221,3 +221,7 @@ This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint
 ## The classroom spend bound, read on 16 Dec 2026
 
 This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. Restore 5 of the same 2.1.0 binary listened after Event 41 / 6008. A classroom till then spent the invoice: 20 tKAS locked at 43 cents, cafe water 10 cents from the lock, leftover redeemed to 0, four of four local and four of four from public Origin, peg true. Eight guests in parallel still eight of eight: four water, four coffee. filled stayed 79. That till is not this repository. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [The classroom spend bound](STUDY.md#the-classroom-spend-bound-read-on-16-dec-2026).
+
+## The classroom swap floor, read on 16 Dec 2026
+
+This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. A 0.1 tKAS lock at about \$0.0217 invoices 0.217 cents, under the integer 0.01 floor. The till raises YOU PAY to the sompi that invoices 1 cent. POST convert amount 0.1 returned 1 cent peg true, local and public Origin. The bank hall has one K Dollar clerk. That till is not this repository. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [The classroom swap floor](STUDY.md#the-classroom-swap-floor-read-on-16-dec-2026).
