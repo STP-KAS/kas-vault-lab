@@ -241,3 +241,7 @@ This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint
 ## The classroom DexCore analog, read on 16 Dec 2026
 
 This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. Highly theoretical. There is no real dollar. Sutton's DEX that passes for a DEX is argent-playground DexCore/DexPair, a draft whole-lot fixed-ratio demo. A classroom till added a DexCore registry and DexPair ratio pairs with partial fills beside the Shorless AMM. Local DexCore 4 of 4. Public Origin 4 of 4, CORS 204. Origin pin `client.mjs?v=218`. That till is not this repository. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [The classroom DexCore analog](STUDY.md#the-classroom-dexcore-analog-read-on-16-dec-2026).
+
+## The crowded leftover, read on 17 Dec 2026
+
+This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. Combined mint analog + mass-5,286 swap + flood on rusty-kaspa v2.3.0 held 30 minutes at feerate 100 (`stop=time`). Combined flood ack 1,554,018. A crowded body leaves about sixteen published KOC2 pays (154 bodies, average 16, storage leftover binds first). MODE=auto died with APPCRASH `0xc0000005` at 251 s then 67 s. Floor at pinned 100 survived. Auto fee-bumping did not. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [The crowded leftover](STUDY.md#the-crowded-leftover-read-on-17-dec-2026).

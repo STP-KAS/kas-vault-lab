@@ -1147,3 +1147,29 @@ Two-sender record 19:55:28Z. Halt about 20:04Z. 491 s. Combined flood+swap+mint 
 Raising miners on that mempool coincided with kaspad APPCRASH 0xc0000005 on the live v2.3.0 process. Miners were stopped. The same binary started again on the same appdir with `--yes`. IBD completed. Probe: 2.3.0, synced, mempool 2, fee 100. The mempool is not saved across restart. 5 stock + 4 vote start only after that node is quiet. Home ASICs were not pointed here.
 
 **A** for the halt, the 491 s counts, and the crash. **C** for a finished 30-minute hold, a measured 30 percent hashrate share, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
+
+The 17 Dec live load that later ran that 30-minute floor is [The crowded leftover, read on 17 Dec 2026](#the-crowded-leftover-read-on-17-dec-2026).
+
+## The crowded leftover, read on 17 Dec 2026
+
+This is the same simulation. It is not Kaspa Dollar. The whitepaper mint is not on this node. `pace.mjs` was not run. Companion log: STP-KAS/tn-master findings 196–198, kaspa-ots-note [17/7](https://github.com/STP-KAS/kaspa-ots-note/blob/main/attempts/2026-12-17/17/7.md) finding 22, and `docs/ksd-sim-2026-12-17-v230.md` on tn-master.
+
+### What
+
+Remco authorized the full load after TN10 miner-version share for rusty-kaspa 2.3.0 was over seventy percent. Combined classroom mint analog + mass-5,286 swap + flood, two senders, ten STP Desk miners, on the private pruned v2.3.0 Testnet-10 node.
+
+MODE=floor at feerate 100 held 30 minutes, `stop=time`. Combined flood ack 1,554,018. Swap ack 230,499. Mint analog ack 164,297. Classroom till 1,286 ok, 12 fail. Peak mempool 421,304. Peak RAM 7.8 GB.
+
+A crowded body on that floor leaves about sixteen published KOC2 pays. 154 bodies, `koc2Fit` 0–26, average 16. Storage leftover bound 133. Compute leftover bound 20. Empty-block cap 26 on 1 body. Fit 0 on 7. Quiet leftover 26 is not the crowded number.
+
+MODE=auto did not finish 30 minutes. Stacked on leftover mempool: 251 s, protected feerate 50,000, then APPCRASH `0xc0000005` offset `0x139d9c8`. Isolated from empty mempool: 67 s, protected feerate 50,000, last kaspad line `Revalidated 123021 and removed 28 high priority transactions`, then APPCRASH offset `0x1585f00`. Four Application Error 1000 rows this afternoon. Floor at pinned 100 survived after a 180 s quiet restore. Auto fee-bumping did not.
+
+### Why
+
+Sutton's 26 is an empty-block identity. A node upgrade cares what happens when flood, swap, and mint analog already occupy the body. MODE=auto is the congestion control that is supposed to keep mint+swap from sitting. On this binary it also died.
+
+### How
+
+`hold30.mjs` MODE=floor then MODE=auto. `leftover-b.mjs` sums per-tx compute and storage on sink plus virtual parents. Published pay used for leftover arithmetic: compute 12,060, storage 8,602, transient 38,120. Appdir was not wiped. The same v2.3.0 binary started again with `--yes`. Home ASICs were not pointed here.
+
+**A** for the floor reports, the leftover body counts, the two auto jsonl tails, and the four Event Log rows. **B** for reading storage leftover as the binder on a published 8,602-storage pay. **C** for a finished 30-minute auto, a named kaspad root cause, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
