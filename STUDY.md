@@ -1231,3 +1231,25 @@ The KVOT supervisor had exited at the 16:02 APPCRASH. Four vote slots were resto
 Detached worktree of origin/main for the fee cap. One `serve.mjs` reload. `$wanted = 4`, `$wantedStock = 10`. leftover-b 40 s twice. Appdir was not wiped. Home ASICs were not pointed here.
 
 **A** for the gather-0 arithmetic, the cap tests, both converts, the four vote slots, and leftover 26. **C** for backing Kaspa Dollar, for a 90% vote window, or for converting all stock miners to KVOT. This is a study. We are not claiming a stablecoin.
+
+## IceRiver KS0 Pro stays off Testnet 10, read on 17 Dec 2026
+
+This is the same simulation. It is not Kaspa Dollar. The whitepaper mint is not on this node. `pace.mjs` was not run. Companion log: STP-KAS/tn-master finding 204, kaspa-ots-note [17/11](https://github.com/STP-KAS/kaspa-ots-note/blob/main/attempts/2026-12-17/17/11.md) finding 26.
+
+### What
+
+Remco asked whether one IceRiver KS0 Pro, or one or two, should hash Testnet 10 for a while, so this desk could compare that box with the KVOT WASM vote miners. The word given was no. Remco then asked to log that this test will not run on TN10.
+
+kHeavyHash is the same algorithm, so an IceRiver can hash Testnet 10 in principle. Live `api-tn10.kaspa.org/info/blockdag` on this pass: difficulty 1,847,136.39, net ≈ 36.94 MH/s, virtualDaa 652029080. One KS0 Pro is 200 GH/s = 200,000 MH/s, about 5,400 × that net. Two boxes would be about 10,800 ×. IceRiver firmware writes a stock coinbase. It cannot write the 13-byte KVOT vote. This node is loopback-only (`127.0.0.1:16211` / `16210` / `17210`). IceRiver talks stratum+tcp. No stratum listener is open. Stock versus vote already exists as STP Desk `kaspa-miner` beside KVOT WASM. WASM vote slots are the i7 hog. An ASIC on the LAN does not cool this CPU.
+
+The box was not plugged. A stratum bridge was not started. The mining address was not changed. Home IceRiver boxes stay on their current Kaspa pool. One box or two, same answer.
+
+### Why
+
+A classroom miner-oracle analog needs some blocks with the 13-byte vote and some without it. One KS0 Pro would take almost every block and still write a stock coinbase, so the vote analog would starve. DAA would then stay high after the box left. The 6 Nov home-ASIC note already left the machines on their current work: one house is one voter. The 10 Nov proxy-beside-ASIC note was recorded and not built.
+
+### How
+
+Public blockdag read. Desk listen table. No plug. No bridge. Appdir was not wiped. Home ASICs were not pointed here.
+
+**A** for the live net hash, the KS0 Pro spec, loopback-only listen, no stratum listener, IceRiver cannot write the 13-byte vote, and the box not pointed. **B** for reading that DAA would stay hard after unplug. **C** for backing Kaspa Dollar, for a 90% vote window, or for pointing the box at TN10. This is a study. We are not claiming a stablecoin.

@@ -249,3 +249,7 @@ This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint
 ## MODE=auto held 30 minutes, read on 17 Dec 2026
 
 This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. MODE=auto on rusty-kaspa v2.3.0 held 30 minutes after a quiet restore (`stop=time`, combined flood ack 3,182,583). Leftover under that cap averages 6.9 and compute leftover binds first. Floor leftover was storage-bound, average 16. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [MODE=auto held 30 minutes](STUDY.md#modeauto-held-30-minutes-read-on-17-dec-2026).
+
+## IceRiver KS0 Pro stays off Testnet 10, read on 17 Dec 2026
+
+This is a study. We are not claiming a stablecoin. There is no Kaspa Dollar mint on this network. One IceRiver KS0 Pro is 200 GH/s against live TN10 ≈ 36.94 MH/s, about 5,400 × the network. IceRiver firmware writes a stock coinbase and cannot write the 13-byte KVOT vote. This node is loopback-only. No stratum listener is open. Stock versus vote already exists as STP Desk beside KVOT WASM. The box was not plugged. A stratum bridge was not started. Home IceRiver boxes stay on their current Kaspa pool. One box or two, same answer. KVOT is a price vote. It is not a mint of dollars. The 78 stays in the section above. The long note is [IceRiver KS0 Pro stays off Testnet 10](STUDY.md#iceriver-ks0-pro-stays-off-testnet-10-read-on-17-dec-2026).
