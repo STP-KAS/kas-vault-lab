@@ -1211,3 +1211,23 @@ A copied-script extra output submitted first failed script-verify: `false stack 
 Unsigned 2 tKAS inbox deposit from the Build wallet. dump-e. Submit e-copy first, then e-zero, then the honest sweep. Short `compete.mjs` MODE=floor burst, then a selected-parent walk of the including body. Temporary assembler deleted after the dumps. Clone stayed at `140884c`. Appdir was not wiped. Home ASICs were not pointed here.
 
 **A** for the two isolation rejects, the honest sweep, and the live KOC2 include in a 48-tx body. **B** for reading storage leftover as the binder on that included pay. **C** for a published-witness grind, a named kaspad root cause of the earlier auto APPCRASH rows, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
+
+## The gather-0 cap and vote analog, read on 17 Dec 2026
+
+This is the same simulation. It is not Kaspa Dollar. The whitepaper mint is not on this node. `pace.mjs` was not run. Companion log: STP-KAS/tn-master findings 202–203, kaspa-ots-note [17/10](https://github.com/STP-KAS/kaspa-ots-note/blob/main/attempts/2026-12-17/17/10.md) finding 25.
+
+### What
+
+A funded tab of 5.50927189 tKAS painted gather 0 on the Shorless DEX because the 87× page rate times 250,000 grams reserved 21.75 tKAS. `feeReserveFor` now caps that phantom at 2 tKAS. Unit tests 4 / 4. sixpack `73652be`. POST `/api/1984/guest/convert` amount 1 returned 2 cents, peg true, HTTP 200, twice. Pin `client.mjs?v=223`.
+
+The KVOT supervisor had exited at the 16:02 APPCRASH. Four vote slots were restored beside ten STP Desk stock miners. Stock `kaspa-miner` does not write the 13-byte vote. Two leftover-b windows with votes on still admit 26 KOC2 pays. No new kaspad APPCRASH after 16:57:24. Whitepaper v1.1 last updated 22 Nov 2026. Docs still list fundraiser close 1 Jan 2027, testnet April, audit May–August, mainnet September. The fundraiser balance was not recorded.
+
+### Why
+
+17/66 kept the covering coin selectable. It does not help when the whole wallet is smaller than the phantom. Four WASM votes are a classroom analog of a miner oracle, not a 90% window and not a KSD mint.
+
+### How
+
+Detached worktree of origin/main for the fee cap. One `serve.mjs` reload. `$wanted = 4`, `$wantedStock = 10`. leftover-b 40 s twice. Appdir was not wiped. Home ASICs were not pointed here.
+
+**A** for the gather-0 arithmetic, the cap tests, both converts, the four vote slots, and leftover 26. **C** for backing Kaspa Dollar, for a 90% vote window, or for converting all stock miners to KVOT. This is a study. We are not claiming a stablecoin.
