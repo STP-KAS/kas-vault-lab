@@ -1172,4 +1172,24 @@ Sutton's 26 is an empty-block identity. A node upgrade cares what happens when f
 
 `hold30.mjs` MODE=floor then MODE=auto. `leftover-b.mjs` sums per-tx compute and storage on sink plus virtual parents. Published pay used for leftover arithmetic: compute 12,060, storage 8,602, transient 38,120. Appdir was not wiped. The same v2.3.0 binary started again with `--yes`. Home ASICs were not pointed here.
 
-**A** for the floor reports, the leftover body counts, the two auto jsonl tails, and the four Event Log rows. **B** for reading storage leftover as the binder on a published 8,602-storage pay. **C** for a finished 30-minute auto, a named kaspad root cause, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
+**A** for the floor reports, the leftover body counts, the two auto jsonl tails, and the four Event Log rows. **B** for reading storage leftover as the binder on a published 8,602-storage pay. **C** for a named kaspad root cause or Kaspa Dollar. A finished 30-minute auto later ran as [MODE=auto held 30 minutes](#modeauto-held-30-minutes-read-on-17-dec-2026). This is a study. We are not claiming a stablecoin.
+
+## MODE=auto held 30 minutes, read on 17 Dec 2026
+
+This is the same simulation. It is not Kaspa Dollar. The whitepaper mint is not on this node. `pace.mjs` was not run. Companion log: STP-KAS/tn-master finding 199, kaspa-ots-note [17/8](https://github.com/STP-KAS/kaspa-ots-note/blob/main/attempts/2026-12-17/17/8.md) finding 23.
+
+### What
+
+MODE=auto on the same v2.3.0 binary held 30 minutes after a quiet restore. `stop=time` 1800.6 s / 1800 s. Protected feerate hit 50,000 at second 50. Combined flood ack 3,182,583. Swap ack 20,533 (included 20,500). Mint analog ack 15,550. Classroom till 1,325 ok, 14 fail. Peak mempool 127,648. Peak RAM 4.4 GB. Sender A coin-exhausted after about 15 minutes. Sender B flood 3,150,431 ack at about 1,750/s. No APPCRASH.
+
+Leftover under that cap: 172 bodies, `koc2Fit` 0–26, average 6.9. Compute leftover bound 135. Storage leftover bound 37. Empty-block cap 26 on 31 bodies. Fit 0 on 80. Floor leftover was storage-bound, average 16.
+
+### Why
+
+Auto1 and auto2 died on this binary. Auto3 used the same flags on a node that had already been quiet and mining. Once mint+swap leave the body, flood fills compute, and the crowded leftover is smaller than the floor leftover.
+
+### How
+
+`hold30.mjs` MODE=auto. `leftover-b.mjs` during the hold. Appdir was not wiped. Home ASICs were not pointed here.
+
+**A** for the two `stop=time` reports, the leftover body counts, and the absence of a new APPCRASH during this window. **B** for reading compute leftover as the binder once mint+swap have left the body. **C** for a named kaspad root cause of the earlier auto APPCRASH rows, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
