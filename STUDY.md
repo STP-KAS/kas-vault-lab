@@ -1193,3 +1193,21 @@ Auto1 and auto2 died on this binary. Auto3 used the same flags on a node that ha
 `hold30.mjs` MODE=auto. `leftover-b.mjs` during the hold. Appdir was not wiped. Home ASICs were not pointed here.
 
 **A** for the two `stop=time` reports, the leftover body counts, and the absence of a new APPCRASH during this window. **B** for reading compute leftover as the binder once mint+swap have left the body. **C** for a named kaspad root cause of the earlier auto APPCRASH rows, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
+
+## The copy-first isolation, read on 17 Dec 2026
+
+This is the same simulation. It is not Kaspa Dollar. The whitepaper mint is not on this node. `pace.mjs` was not run. Companion log: STP-KAS/tn-master findings 200–201, kaspa-ots-note [17/9](https://github.com/STP-KAS/kaspa-ots-note/blob/main/attempts/2026-12-17/17/9.md) finding 24.
+
+### What
+
+A copied-script extra output submitted first failed script-verify: `false stack entry at end of script execution` (`dc9b5a0c`). A mutated extra output of value 0 then failed isolation on output 2 (`aa4bd205`). The honest sweep submitted (`9c8cbf1a`, compute 9,481, storage 0, transient 30,604). A live KOC2 pay (`e9cfd833`, compute 12,060, storage 381,732, transient 38,120) sat in chain block `432c55e7` at DAA 651919650 with 48 transactions, leftover `koc2Fit` 13, storage leftover binds. Short ordinary burst `stop=no-coins` 6.1 s, pay ack 3,744, swap ack 2,128, peak mempool 1,910. No APPCRASH.
+
+### Why
+
+17/6 submitted the honest sweep first, so the mutated siblings were mempool double-spends. Isolation never saw the extra output. 17/7 and 17/8 measured leftover arithmetic on crowded bodies without submitting a vault pay. Sutton's 26 is an empty-block identity. A 48-transaction body on this pass still had room for 13 more of those pays.
+
+### How
+
+Unsigned 2 tKAS inbox deposit from the Build wallet. dump-e. Submit e-copy first, then e-zero, then the honest sweep. Short `compete.mjs` MODE=floor burst, then a selected-parent walk of the including body. Temporary assembler deleted after the dumps. Clone stayed at `140884c`. Appdir was not wiped. Home ASICs were not pointed here.
+
+**A** for the two isolation rejects, the honest sweep, and the live KOC2 include in a 48-tx body. **B** for reading storage leftover as the binder on that included pay. **C** for a published-witness grind, a named kaspad root cause of the earlier auto APPCRASH rows, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
