@@ -1253,3 +1253,58 @@ A classroom miner-oracle analog needs some blocks with the 13-byte vote and some
 Public blockdag read. Desk listen table. No plug. No bridge. Appdir was not wiped. Home ASICs were not pointed here.
 
 **A** for the live net hash, the KS0 Pro spec, loopback-only listen, no stratum listener, IceRiver cannot write the 13-byte vote, and the box not pointed. **B** for reading that DAA would stay hard after unplug. **C** for backing Kaspa Dollar, for a 90% vote window, or for pointing the box at TN10. This is a study. We are not claiming a stablecoin.
+
+## The APPCRASH restores, read on 19 Dec 2026
+
+This is a study. We are not claiming a stablecoin. The sections above stay. There is no Kaspa Dollar mint on this network.
+
+**Claim.** Every kaspad APPCRASH on this desk from 15 Dec 2026 through 19 Dec 2026 17:44:59Z is a Windows access violation `0xc0000005` in `kaspad.exe`. The named kaspad root cause is C. The same binary, the same appdir, and a 90-second quiet restore put the node back. Full mix is typically three to four minutes from the crash.
+
+**Fact.** Windows Application event 1000 recorded 32 kaspad APPCRASH exits, exception `0xc0000005`, module `kaspad.exe`. Ten used the v2.1.0 binary (PE time stamp `0x6ab28e7b`). Twenty-two used official v2.3.0 (PE time stamp `0x6b22a683`). Faulting process id is the hex field in that event, not the dump process. RAM free at the later v2.3.0 crashes was about 17–19 GB. The classroom till stayed HTTP 200 across those restores. A second kaspad was not started. The appdir was not wiped. Home ASICs stay. `pace.mjs` was not run.
+
+**Fact.** The four v2.1.0 crashes already in [The prune crash](#the-prune-crash-read-on-16-dec-2026) landed while Header and Block pruning was running. Six more v2.1.0 crashes followed on 16 Dec 2026 after Event 41 / 6008 at 07:22:29 local (that Event 41 is an unexpected shutdown, not an APPCRASH). The node then moved to v2.3.0 on the existing appdir. v2.3.0 prune cycles in the live log completed at local 17 Dec 00:24, 12:29; 18 Dec 00:37, 12:45; 19 Dec 00:33, 12:53. Last log lines at several v2.3.0 crashes are ordinary `Accepted` / `Processed` blocks. The next process then logs IBD. Two fast deaths (~14 min after restore) sit next to a prune: 19 Dec 11:46:34Z, then prune completed 12:53:02 local on the following process; 19 Dec 16:56:01Z.
+
+**Fact.** v2.3.0 fault offsets repeat. Offset `0x139d9c8` is 18 of 22. Offset `0x1a24725` is three (17 Dec 20:03:24Z, 18 Dec 22:45:05Z, 19 Dec 11:46:34Z). Offset `0x1585f00` is the isolated MODE=auto crash at 17 Dec 15:57:24Z, last kaspad line `Revalidated 123021 and removed 28 high priority transactions`. Offset `0x1a1905a` is one, 17 Dec 23:19:35Z. Raising miners too soon after a restore historically coincided with a crash. MODE=auto on a leftover mempool died at 251 s then 67 s; the same auto held 30 minutes after a quiet restore.
+
+**Fact.** Each row is one event 1000. Restore is the next `P2P Server starting` line in `rusty-kaspa.log`. Times are UTC. Delay is crash to that listen.
+
+| When (UTC) | Ver | Pid | Offset | Restore listen | Delay | Note |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-15T23:27:42Z | 2.1.0 | 14972 | 0x1786a70 | ~23:28Z | ~1 min | prune traversed 282000 |
+| 2026-12-15T23:35:34Z | 2.1.0 | 34832 | 0x197c1ca | ~23:36Z | ~1 min | prune traversed 188000 |
+| 2026-12-16T00:06:04Z | 2.1.0 | 37188 | 0x197c1ca | ~00:07Z | ~1 min | prune traversed 158000 |
+| 2026-12-16T00:12:17Z | 2.1.0 | 32232 | 0x185e3a9 | 00:13:23Z | ~1 min | prune traversed 229000. Restore 4 lasted ~4.5 h, then Event 41 |
+| 2026-12-16T08:00:44Z | 2.1.0 | 30308 | 0x14daf10 | restore 5, listen &lt;45 s | | Event 41 had already stopped restore 4 |
+| 2026-12-16T10:55:19Z | 2.1.0 | 22532 | 0x1acef14 | same binary | | |
+| 2026-12-16T11:09:21Z | 2.1.0 | 15692 | 0x185e3a9 | same binary | | |
+| 2026-12-16T11:26:01Z | 2.1.0 | 19892 | 0x19321ed | same binary | | |
+| 2026-12-16T11:28:48Z | 2.1.0 | 35036 | 0x1786a70 | same binary | | |
+| 2026-12-16T11:34:02Z | 2.1.0 | 1796 | 0x185e3a9 | same binary | | last v2.1.0 APPCRASH |
+| 2026-12-16T20:07:02Z | 2.3.0 | 19800 | 0x139d9c8 | 20:07:56Z | 54 s | miners raised after the halt |
+| 2026-12-16T20:09:59Z | 2.3.0 | 19076 | 0x139d9c8 | 20:12:21Z | 2 min 22 s | second death ~3 min later |
+| 2026-12-17T15:02:14Z | 2.3.0 | 17532 | 0x139d9c8 | 15:04:05Z | 1 min 51 s | MODE=auto, 251 s |
+| 2026-12-17T15:06:39Z | 2.3.0 | 17548 | 0x139d9c8 | 15:07:16Z | 37 s | |
+| 2026-12-17T15:50:15Z | 2.3.0 | 36568 | 0x139d9c8 | 15:50:52Z | 37 s | |
+| 2026-12-17T15:57:24Z | 2.3.0 | 34920 | 0x1585f00 | 15:58:59Z | 1 min 35 s | isolated auto, 67 s |
+| 2026-12-17T20:03:24Z | 2.3.0 | 31612 | 0x1a24725 | 21:07:09Z | ~64 min | operator gap |
+| 2026-12-17T21:50:13Z | 2.3.0 | 22196 | 0x139d9c8 | 21:50:50Z | 37 s | |
+| 2026-12-17T23:19:35Z | 2.3.0 | 2640 | 0x1a1905a | 23:20:06Z | 31 s | |
+| 2026-12-18T00:54:18Z | 2.3.0 | 16188 | 0x139d9c8 | 00:55:03Z | 45 s | |
+| 2026-12-18T02:27:44Z | 2.3.0 | 30596 | 0x139d9c8 | 02:28:20Z | 36 s | |
+| 2026-12-18T08:49:40Z | 2.3.0 | 13192 | 0x139d9c8 | 08:49:59Z | 19 s | after public P2P rebind 08:12Z |
+| 2026-12-18T09:35:18Z | 2.3.0 | 23432 | 0x139d9c8 | 09:35:41Z | 23 s | |
+| 2026-12-18T13:21:12Z | 2.3.0 | 34340 | 0x139d9c8 | 13:21:41Z | 29 s | |
+| 2026-12-18T14:01:03Z | 2.3.0 | 5820 | 0x139d9c8 | 14:02:06Z | 63 s | |
+| 2026-12-18T22:45:05Z | 2.3.0 | 35392 | 0x1a24725 | 22:45:35Z | 30 s | |
+| 2026-12-19T02:37:42Z | 2.3.0 | 33712 | 0x139d9c8 | 02:38:37Z | 55 s | |
+| 2026-12-19T11:32:21Z | 2.3.0 | 7488 | 0x139d9c8 | 11:32:58Z | 37 s | |
+| 2026-12-19T11:46:34Z | 2.3.0 | 28656 | 0x1a24725 | 11:46:52Z | 18 s | ~14 min uptime; prune completed 11:53:02Z on the next process |
+| 2026-12-19T16:42:22Z | 2.3.0 | 30152 | 0x139d9c8 | 16:43:33Z | 71 s | |
+| 2026-12-19T16:56:01Z | 2.3.0 | 4968 | 0x139d9c8 | 16:56:31Z | 30 s | ~14 min uptime |
+| 2026-12-19T17:44:59Z | 2.3.0 | 18940 | 0x139d9c8 | 17:45:38Z | 39 s | live restore |
+
+**Fact.** Restore on v2.3.0 is one process of the same official binary on the same appdir, with `--yes`. From 18 Dec 08:12Z the launcher binds P2P `0.0.0.0:16211` and `--externalip=81.243.19.34:16211`. RPC stays `127.0.0.1:16210` and Borsh `127.0.0.1:17210`. Steps: start that launcher; wait `getServerInfo` synced (probe 2.3.0, testnet-10); leave miners off about 90 s; start the vote-pool supervisor at `$wantedStock=7` `$wanted=2`; confirm one kaspad, seven STP Desk, two KVOT, till HTTP 200, pin `client.mjs?v=224`. Do not start miners before that quiet. Do not start a second kaspad. Process listen is typically 18–70 s after the crash (median about 37 s). IBD on the existing appdir is seconds to a couple of minutes. Quiet 90 s. Miner refill about 20 s. Full mix is typically three to four minutes. The 17 Dec 20:03:24Z row waited about 64 minutes because nothing started the launcher. Live on this write: pid 35156 from 2026-12-19T17:45:35Z, ram about 1.8 GB, synced, public P2P, mix 7+2, till 200, pin `v=224`.
+
+**Reasoning.** The crash is a native access violation inside kaspad. It is not an out-of-memory kill, and it is not the till. The same offsets come back, so the same code path is being hit. Prune is in the picture for the four v2.1.0 rows and for some fast v2.3.0 deaths. Last lines at other v2.3.0 rows are ordinary accept, so prune is not proven on every row. Raising miners too soon, and MODE=auto on a leftover mempool, coincided with crashes; a 90-second quiet restore then held. That is a working restart, not a named bug. The 78 tests stay in the section above. This pass did not add one. No upstream issue was opened. KVOT is a price vote. It is not a mint of dollars.
+
+**A** for the 32 event-1000 rows, the two PE time stamps, the repeating v2.3.0 offsets, the `P2P Server starting` delays, the live pid 35156 mix, and till HTTP 200. **B** for reading prune and early miner start as the load next to many of those rows. **C** for a named kaspad root cause, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
