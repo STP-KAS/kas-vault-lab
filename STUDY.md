@@ -1308,3 +1308,53 @@ This is a study. We are not claiming a stablecoin. The sections above stay. Ther
 **Reasoning.** The crash is a native access violation inside kaspad. It is not an out-of-memory kill, and it is not the till. The same offsets come back, so the same code path is being hit. Prune is in the picture for the four v2.1.0 rows and for some fast v2.3.0 deaths. Last lines at other v2.3.0 rows are ordinary accept, so prune is not proven on every row. Raising miners too soon, and MODE=auto on a leftover mempool, coincided with crashes; a 90-second quiet restore then held. That is a working restart, not a named bug. The 78 tests stay in the section above. This pass did not add one. No upstream issue was opened. KVOT is a price vote. It is not a mint of dollars.
 
 **A** for the 32 event-1000 rows, the two PE time stamps, the repeating v2.3.0 offsets, the `P2P Server starting` delays, the live pid 35156 mix, and till HTTP 200. **B** for reading prune and early miner start as the load next to many of those rows. **C** for a named kaspad root cause, or Kaspa Dollar. This is a study. We are not claiming a stablecoin.
+
+## The hardware question, written on 24 Dec 2026
+
+This is a study. We are not claiming a stablecoin. Nothing in this section was run. No miner was started. No node was started. No ASIC was unplugged or pointed anywhere. The live desk stays as it is.
+
+### What
+
+On 24 Dec 2026 the open question was whether the Kaspa Dollar design changes what a miner spends or what a node spends. The how-it-works page, read the same day, says a vote does not affect the outcome of the block reward or how quickly one can mine a block, and that it requires no stake and no additional hardware. That sentence is the hypothesis. It is not a result from this desk.
+
+The 13-byte coinbase vote is not their zero-knowledge proof. On 10 Dec 2026 this node did not have the draft proof opcodes, and the coinbase vote does not enter that queue. The proxy note already records that a proof is a different machine from the miner that writes the byte. This plan does not measure the proof, the unpublished covenant, or a mint of KSD. The inclusion tests of 10–17 Dec stay inclusion tests. They are not this comparison.
+
+### Why the arms are separate
+
+A coinbase price is not a change to the hash. The header binds the payload the miner hashed. Thirteen extra bytes change the coinbase, the merkle root, and therefore the header that is hashed. They do not add fields to the header. A different puzzle is not a heavier puzzle. Hash rate is hashes per second of that header.
+
+Stock `kaspa-miner` does not write the 13-byte vote. The WASM voter is another program. A gap between those two programs is not evidence that thirteen bytes cost more. An IceRiver KS0 Pro hashes kHeavyHash and writes a stock coinbase. It cannot write the vote. One such box is 200 GH/s, about 5,400 times the public Testnet 10 net read on 17 Dec 2026. Pointing it at that net would take almost every block, leave a vote analog starving, and leave the DAA hard after the box left. The box stays off Testnet 10. The 6 Nov note still holds: one house is one voter, and an ASIC does not wait to be asked.
+
+### How
+
+Phase 1 is CPU. It is the only phase a later pass may start. Phase 2 does not start until phase 1 has numbers in this file. If the comparison is never run, this section stays the plan.
+
+Phase 1, one CPU thread, a private devnet.
+
+1. New private devnet. Localhost only. No peers, no DNS seeds, no UPnP. Other ports and another data directory than the live desk. It is not public Testnet 10 and it is not mainnet. Do not stop, restart, or use the live desk kaspad, its stock miners, or its vote workers.
+
+2. One miner binary that can submit a block with a chosen coinbase extra. Read the flag from that binary's own help on the day. Do not compare stock `kaspa-miner` with the WASM voter as if they were the same hasher. One thread. If the live desk is already on this machine, stay at one thread, and stop this test if those desk miners have to be cut to keep the machine usable.
+
+3. Write the clock down before the first hash. Each leg is 600 seconds of wall clock. Three legs, in order. Leg A is vote off: the binary's own extra, and no `KVOT` tag. Leg B is vote on: the extra data is exactly 13 bytes, tag `KVOT`, version 1, and one price above zero. Leg A again. The two A legs are the noise. Stop the miner between legs. Leave the private node up across the three legs so the node process is the same. Do not add a mempool flood. Do not raise the thread count.
+
+4. For each leg record the wall start and stop in UTC, the hashes, the accepts, the rejects, the miner's CPU time, the private node's CPU time, the private node's working set at the start and at the stop, the extra-data length of one accepted block, and the coinbase value of that block. Read the extra from the block. A leg that did not write the extra it was assigned is void.
+
+5. The result rule is fixed before the run. If leg B sits inside the span of the two A legs on hashes, on accepts, and on node CPU time, write "no separation". If it sits outside that span, write the three numbers and which counter moved. Do not call the vote heavier from one counter alone. The reward check is the coinbase value, not the hash rate. The time-to-find check is accepts per 600 seconds at one thread. The hardware check is that the machine did not change.
+
+6. Stop the private miner and the private node at the end. Do not peer the devnet out. Write the result, the time, and the counters under this heading. Until that write, the result is "not run".
+
+Phase 2, a few old IceRivers. Two or three boxes, one at a time. Only after phase 1 is in this file.
+
+1. Do not point a box at public Testnet 10, at the live desk node, or at a public stratum port. Do not change a pool worker for the baseline. Do not leave a bridge listening.
+
+2. Baseline, read only. For each box already on its current pool, record 600 seconds of the pool's reported hashrate, the box's own hashrate if the panel shows it, power if the panel shows it, and the reject or stale count. No worker name and no address go in the note. Then the next box. This baseline has no vote. It does not answer the vote question. It is the machine's ordinary spend.
+
+3. The vote check needs a job whose only difference is those 13 bytes. The proxy in the 10 Nov note was not built. Until a private job can be shown with the extra equal to 13 bytes and nothing else, this step stops, and the note says the vote was not applied.
+
+4. If that job exists: one box, 600 seconds or 30 blocks, whichever comes first. Write the cap down before the cable moves. At the cap, the box goes back to its current pool before another box is touched. No second box in the same hour.
+
+5. Compare that box with its own baseline, not with the CPU legs. Outside the baseline's own repeat, or no separation. A stock coinbase from the box means the vote was not on the hardware. Write that, and stop.
+
+**Reasoning.** The page can be right about the header and still leave the node and the voter process unmeasured. The fair miner test holds the hasher fixed. The fair node test holds the node fixed and does not mix in the flood already recorded. The IceRiver is a later check of the same header question on a machine that already hashes. It stays off the public testnet because the 17 Dec numbers still hold. This desk does not know the result. The test was not run.
+
+**A** for the page sentence, the 13-byte size, the KS0 Pro ratio already recorded, and the fact that this pass started nothing. **B** for the order CPU then IceRiver, and for treating two A legs as the noise. **C** for a measured difference, for pointing a box at Testnet 10, and for calling this a mint. This is a study. We are not claiming a stablecoin.
