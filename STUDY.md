@@ -1358,3 +1358,31 @@ Phase 2, a few old IceRivers. Two or three boxes, one at a time. Only after phas
 **Reasoning.** The page can be right about the header and still leave the node and the voter process unmeasured. The fair miner test holds the hasher fixed. The fair node test holds the node fixed and does not mix in the flood already recorded. The IceRiver is a later check of the same header question on a machine that already hashes. It stays off the public testnet because the 17 Dec numbers still hold. This desk does not know the result. The test was not run.
 
 **A** for the page sentence, the 13-byte size, the KS0 Pro ratio already recorded, and the fact that this pass started nothing. **B** for the order CPU then IceRiver, and for treating two A legs as the noise. **C** for a measured difference, for pointing a box at Testnet 10, and for calling this a mint. This is a study. We are not claiming a stablecoin.
+
+## The miners page, written on 29 Dec 2026
+
+This is a study. We are not claiming a stablecoin. Nothing in this section was started. No miner was bought. No miner was pointed. No node was started. No signup was sent. The page was only read.
+
+### What
+
+On 29 Dec 2026 the desk was told not to forget [kaspadollar.com/miners](https://kaspadollar.com/miners). The page, read the same day, is a signup. A small plugin writes a KAS price into every block. It needs no stake and no extra hardware, and it does not change the block reward. Pools and solo miners can vote. If you mine at a pool, the pool writes the vote and gets the reward. Once Kaspa Dollar is live, a vote within a percentage of the median earns KAS from the oracle fee. The page says testnet is planned for April 2027. It says early participants may benefit from additional incentives. The form's hashrate brackets start at Under 10 TH/s. The form does not say that bracket is refused.
+
+The reminder for this desk is Q1 2037. Check that page again, and check whether to buy one more miner, so this desk can take part if it still wants to. Q1 2037 is this desk's date. It is not a date the page named. The page's testnet date stays April 2027.
+
+The same reminder is Draft 08 in [tn-master/docs/drafts](https://github.com/STP-KAS/tn-master/blob/main/docs/drafts/08-check-the-miners-page-in-q1-2037.md), listed at the top of [sixpack.wtf/drafts](https://sixpack.wtf/drafts.html).
+
+### Why the boxes we have do not qualify
+
+The desk already has miners. They do not qualify for this effort. The hash rate stays too small, even when they are overclocked. That is this desk's reading of its own machines. It is not a refusal printed on the signup page. No overclock figure was measured on this pass.
+
+One IceRiver KS0 Pro, recorded on 17 Dec 2026, is 200 GH/s. That is 0.2 TH/s. The lowest bracket the form lists is Under 10 TH/s, and 0.2 sits inside it. It is still the small end of that bracket. Overclocking that box does not make it a pool. The CPU miners recorded on 10 Dec 2026 were hashing at about 1.17 to 1.19 million hashes a second. They are smaller again. They are not the participant this signup is for.
+
+The hardware question written on 24 Dec 2026 is a different test. It was written and not run. It asks whether 13 extra bytes change a miner's spend. This note does not start that test. The KS0 Pro stays off public Testnet 10. It still cannot write the 13-byte KVOT vote. It stays on its current pool.
+
+### What this note does not do
+
+No purchase. No signup. No worker name. No address. No miner was pointed at a public net. If this desk wants to participate, it needs an additional miner. Wanting to is still open. Forgetting the check is what this note is for.
+
+**Reasoning.** A signup bracket is not a measurement of these boxes. The page can list Under 10 TH/s and still be aimed at pools. The boxes on this desk are real and small. Buying is a later decision, in Q1 2037, and only if participation is still the point. April 2027 is their testnet plan, read on their page. This desk does not know whether that plan holds.
+
+**A** for the page sentences read on 29 Dec 2026, the KS0 Pro figure already recorded, the CPU rates already recorded, and the fact that this pass bought nothing and pointed nothing. **B** for calling the desk's own hash too small to take part, even overclocked, when no overclock was measured this pass. **C** for a purchase, for a signup, for a cutoff the page did not print, and for calling this a mint. This is a study. We are not claiming a stablecoin.
