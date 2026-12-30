@@ -5,7 +5,7 @@
 
 import { createRequire } from "node:module";
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { homedir, tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { spawnSync } from "node:child_process";
@@ -14,9 +14,10 @@ import { encodeEntry, withRedeem } from "./sigscript.mjs";
 const URL = "ws://127.0.0.1:17610";
 const GRPC = "grpc://127.0.0.1:16610";
 const NETWORK = "devnet";
-const WASM = "C:\\Users\\Remco\\Documents\\kaspa\\tn10-core-stress\\sdk\\kaspa-wasm32-sdk\\nodejs\\kaspa\\kaspa.js";
-const SILVERC = "C:\\Users\\Remco\\tools\\silverc\\silverc.exe";
-const MINE = "C:\\Users\\Remco\\Documents\\kaspa\\stpnet\\target\\release\\stp-mine.exe";
+const HOME = process.env.USERPROFILE || process.env.HOME || homedir();
+const WASM = process.env.KASPA_WASM || join(HOME, "Documents", "kaspa", "tn10-core-stress", "sdk", "kaspa-wasm32-sdk", "nodejs", "kaspa", "kaspa.js");
+const SILVERC = process.env.SILVERC || join(HOME, "tools", "silverc", "silverc.exe");
+const MINE = process.env.MINE || join(HOME, "Documents", "kaspa", "stpnet", "target", "release", "stp-mine.exe");
 const KEYS = "C:\\kaspa-stpnet\\wallets\\keys.txt";
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
 const SOURCE = join(ROOT, "contracts", "promise.sil");

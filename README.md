@@ -1,6 +1,8 @@
 # kas-vault-lab
 
 > **Standing Rules:** [STP-KAS/tn-master/docs/STANDING-RULES.md](https://github.com/STP-KAS/tn-master/blob/main/docs/STANDING-RULES.md)
+>
+> **Disclaimer:** [DISCLAIMER.md](DISCLAIMER.md)
 
 Intentions are good; thought process is questionable.
 

@@ -48,7 +48,7 @@ The mint price may fall at once, may rise by at most 10 percent an hour, and doe
 
 ## The compiler, 5 Nov 2026
 
-The broadcasts were compiled with the desk binary `C:\Users\Remco\tools\silverc\silverc.exe`. Its SHA-256 is `2104b9792d9e6333afddc2f4300f502d3010ead052094696e66af1dfa947ac8e`. That is the Windows asset from SilverScript `v1-rc1`, published 30 Aug 2026. The sources say `pragma silverscript ^0.1.0`. The artifact field is `compiler_version` `0.1.0`.
+The broadcasts were compiled with the desk SilverScript compiler. Its SHA-256 is `2104b9792d9e6333afddc2f4300f502d3010ead052094696e66af1dfa947ac8e`. That is the Windows asset from SilverScript `v1-rc1`, published 30 Aug 2026. The sources say `pragma silverscript ^0.1.0`. The artifact field is `compiler_version` `0.1.0`.
 
 The Windows asset from the `v1.0.0` release, published 9 Sep 2026, has SHA-256 `ce1e0ef5f1f415f371d3d2426e788597a388635da8cbe93e72e95a4f754b29af`. It compiled `contracts/promise.sil`, `contracts/position.sil`, and `contracts/peg.sil` from the same sources and the same constructor arguments. Each bytecode matched the desk binary, including a position constructor with quote 400000000. The artifact field stayed `0.1.0`. The four commits from `v1-rc1` to `v1.0.0` add resource checks and a version label. They did not change the bytes these three files emit.
 

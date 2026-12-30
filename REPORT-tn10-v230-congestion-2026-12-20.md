@@ -4,7 +4,7 @@ This is not a neuron clock and it does not arm a storm. Hosts are not named. Not
 All private keys, wallet addresses, hostnames, IPs, ports, covenant IDs, and txids are omitted.
 
 ## Setup
-- Local Testnet-10 `rusty-kaspa` **v2.3.0** wRPC node on Windows 11 Pro (synced, UTXO-indexed; public paths referenced as `C:\Users\Fermi\...`).
+- Local Testnet-10 `rusty-kaspa` **v2.3.0** wRPC node on Windows 11 Pro (synced, UTXO-indexed). The local Windows path is not written here.
 - All contracts compiled with `silverc` (`promise-pass.sil` `669 B`, `vault.sil` `12,493 B`, `peg.sil` `9,369 B`).
 - Every covenant transaction ran concurrently with a live background congestion drizzle of `1,545 × 16 KB` payload transactions (`25.3 MB` payload) on the same v2.3.0 node.
 - Ephemeral working bankroll swept **100%** back at completion (`0` UTXOs, `0.0000 tKAS` remaining).
